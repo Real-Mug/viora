@@ -2,8 +2,8 @@
 # Viora Hosting - Apache / LiteSpeed configuration
 # -----------------------------------------------------------------------------
 # For the static build (DEPLOY_TARGET=static). Upload the contents of ./out to
-# public_html; this file travels with them because anything in ./public is
-# copied into the export.
+# public_html, then copy this file (deploy/apache/.htaccess) in beside them.
+# It lives outside public/ so Vercel does not serve it as a public file.
 #
 # On a Node host these rules are not used - next.config.ts carries the
 # equivalent header configuration instead.

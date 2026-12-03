@@ -12,7 +12,7 @@ import { CTA } from "@/lib/config/site";
  * here are a moved property URL or a mistyped path, so the page routes them
  * back to the two things they were probably looking for.
  *
- * On the static export this renders to /404.html, which public/.htaccess sets
+ * On the static export this renders to /404.html, which deploy/apache/.htaccess sets
  * as the Apache ErrorDocument.
  */
 export const metadata: Metadata = {

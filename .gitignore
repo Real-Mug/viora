@@ -23,3 +23,6 @@ public/images/**/*-[0-9]*w.avif
 
 # Added by `vercel link`: holds the project and org ids used by CLI deploys.
 .vercel
+
+# Local audit reports (may name private details; the repo is public).
+/audit/

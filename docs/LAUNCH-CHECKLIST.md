@@ -86,8 +86,8 @@ In `src/lib/config/site.ts`:
 - [ ] `NEXT_PUBLIC_SITE_URL` set to the live origin, no trailing slash
 - [ ] `npm run verify` passes
 - [ ] Contents of `out/` uploaded to `public_html` (contents, not the folder)
-- [ ] `public_html/.htaccess` present — check for it explicitly; FTP clients
-      routinely skip dotfiles
+- [ ] `deploy/apache/.htaccess` copied into `public_html` — check for it
+      explicitly; FTP clients routinely skip dotfiles
 - [ ] SSL certificate issued and HTTPS confirmed working in hPanel
 - [ ] **Then** uncomment the HTTPS redirect in `.htaccess`
 - [ ] **Then** uncomment exactly one canonical-host block (www or apex, never

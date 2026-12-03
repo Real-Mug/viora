@@ -204,7 +204,7 @@ async function main() {
   }
 
   /* --- Required files ----------------------------------------------------- */
-  for (const required of ["sitemap.xml", "robots.txt", "404.html", ".htaccess"]) {
+  for (const required of ["sitemap.xml", "robots.txt", "404.html"]) {
     if (!(await exists(join(outDir, required)))) errors.push(`missing required file: ${required}`);
   }
 

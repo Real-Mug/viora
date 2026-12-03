@@ -50,8 +50,9 @@ The default build (`DEPLOY_TARGET=static`) emits a fully static site to `./out`.
 2. `npm run verify`
 3. Upload **the contents of `./out`** into `public_html` — the contents, not the
    folder itself.
-4. Confirm `public_html/.htaccess` exists. It ships inside `out/` and carries
-   the security headers, compression, caching and redirect rules.
+4. Copy `deploy/apache/.htaccess` into `public_html`. It carries the security
+   headers, compression, caching and redirect rules. It is kept outside
+   `public/` so Vercel never serves it as a public file.
 5. In hPanel, issue the SSL certificate and confirm HTTPS serves correctly.
 6. **Only then**, uncomment the HTTPS-redirect block and the canonical-host
    block in `.htaccess`, picking either www or apex — one or the other, never
@@ -257,7 +258,8 @@ there is no fake dashboard UI.
   the visitor accepts cookies.
 - Images carry explicit dimensions; the hero and first card row are `priority`,
   everything else is lazy.
-- Long-cache headers for fingerprinted assets, no-cache for HTML (`.htaccess`).
+- Long-cache headers for fingerprinted assets, no-cache for HTML (`vercel.json`;
+  `deploy/apache/.htaccess` on Apache).
 
 ## Hero background video
 
@@ -326,7 +328,8 @@ respected globally.
 
 Input validated with Zod on the client and again server-side wherever it lands;
 honeypot, timing and throttle checks on public forms; per-IP rate limiting in the
-Node handler; CSP and security headers in `.htaccess`; no secrets in
+Node handler; CSP and security headers in `vercel.json` (and
+`deploy/apache/.htaccess` on Apache); no secrets in
 `NEXT_PUBLIC_*`; no raw HTML rendered from content; external links carry
 `rel="noopener noreferrer"`; exact property addresses are never published.
 

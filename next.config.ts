@@ -55,7 +55,7 @@ const nextConfig: NextConfig = {
     removeConsole: process.env.NODE_ENV === "production" ? { exclude: ["error", "warn"] } : false,
   },
   // Security headers here are only honoured by a Node host. The static export
-  // gets them from vercel.json on Vercel and from public/.htaccess on Apache
+  // gets them from vercel.json on Vercel and from deploy/apache/.htaccess on Apache
   // (Hostinger), so the key is omitted rather than defined and silently ignored.
   ...(isStatic
     ? {}

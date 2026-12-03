@@ -33,7 +33,7 @@
       "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
     },
     {
-      "source": "/(\\.htaccess|\\.nojekyll)",
+      "source": "/\\.nojekyll",
       "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
     }
   ]
