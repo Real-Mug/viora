@@ -137,7 +137,7 @@ export const serviceAreas: ServiceArea[] = [
     intro: [
       "Toronto is a dense, year-round market with steady business travel, a heavy events calendar and one of the most tightly regulated short-term rental regimes in the country. That combination rewards owners who run a genuinely professional operation and punishes those who treat it casually.",
       "The practical constraints here are less about demand and more about permission. Whether a property can be let short-term at all depends on the city's registration regime, the condominium declaration and rules, and in some buildings a blanket prohibition that no amount of listing work can get around.",
-      "We work with Toronto owners on the operational side: guest communication that holds up against a demanding guest base, turnovers that fit around tight condo booking windows for elevators and loading bays, and listings that compete on clarity rather than price alone.",
+      "We do not run a home in Toronto yet; the homes we manage today are in Waterloo, Kitchener and London. For a Toronto owner the work would be the operational side: guest communication that holds up against a demanding guest base, turnovers that fit around tight condo booking windows for elevators and loading bays, and listings that compete on clarity rather than price alone.",
     ],
     areasServed: [
       "Downtown and the Financial District",
@@ -188,7 +188,7 @@ export const serviceAreas: ServiceArea[] = [
     intro: [
       "Vancouver has consistent visitor demand across the year and a short-term rental framework that is among the strictest in Canada. British Columbia's provincial legislation and the city's own licensing regime both apply, and the two do not always work the same way.",
       "For owners, this means the first question is never how to price the property. It is whether the property qualifies at all, and under which set of rules.",
-      "Where a property does qualify, the work is familiar: presenting it properly, holding a high standard of cleanliness in a competitive market, and responding to guests quickly enough that reviews stay strong.",
+      "Where a property does qualify, the work is familiar: presenting it properly, holding a high standard of cleanliness in a competitive market, and responding to guests quickly enough that reviews stay strong. We do not run a home in Vancouver yet, so the first conversation is about which rules apply to yours.",
     ],
     areasServed: [
       "Downtown and Coal Harbour",
@@ -239,7 +239,7 @@ export const serviceAreas: ServiceArea[] = [
     intro: [
       "Montreal is one of Canada's strongest leisure markets, with a summer festival season that concentrates demand into a few months and a guest mix that skews heavily toward short city breaks.",
       "It is also a market with a distinct regulatory structure: Quebec operates a provincial registration regime for tourist accommodation, with registration numbers required on listings, alongside borough-level zoning rules that decide where short-term letting is permitted at all.",
-      "We work with Montreal owners on operations, guest communication and seasonal pricing, with attention to the bilingual expectations of a significant share of guests.",
+      "We do not run a home in Montreal yet. For a Montreal owner the focus would be operations, guest communication and seasonal pricing, with attention to the bilingual expectations of a significant share of guests.",
     ],
     areasServed: [
       "Le Plateau-Mont-Royal",
@@ -289,7 +289,7 @@ export const serviceAreas: ServiceArea[] = [
     intro: [
       "Calgary is a comparatively accessible short-term rental market: licensing is required but the framework is workable, and the city does not impose the principal-residence restrictions found in Toronto or Vancouver.",
       "Demand has two distinct drivers. Corporate and relocation stays run through the year and favour longer bookings, well-equipped kitchens and a proper workspace. Event demand spikes hard around the Stampede and major conferences, and rewards owners who price for it deliberately.",
-      "The property types that work here are also broader than in the dense eastern markets - townhouses and whole houses are viable in a way they often are not downtown.",
+      "The property types that work here are also broader than in the dense eastern markets - townhouses and whole houses are viable in a way they often are not downtown. We do not run a home in Calgary yet; the homes we manage today are in Waterloo, Kitchener and London, Ontario.",
     ],
     areasServed: [
       "Beltline and downtown",
@@ -339,7 +339,7 @@ export const serviceAreas: ServiceArea[] = [
     intro: [
       "Muskoka concentrates most of its revenue into a short summer, with a shoulder season that works for the right property and a winter that does not work for most. That shape changes almost everything about how a property should be priced and run.",
       "It is also a market where operations are genuinely hard. Cleaners and trades are booked out months ahead in July and August, drive times between properties are long, and cottages carry systems - wells, septic, docks, propane, generators - that a city apartment does not have.",
-      "We manage cottage properties with seasonal routines built in: opening and closing, systems checks between bookings, and guest expectations set properly before a family drives two and a half hours to get there.",
+      "We have not run a Muskoka cottage yet. One needs seasonal routines built in from the start: opening and closing, systems checks between bookings, and guest expectations set properly before a family drives two and a half hours to get there.",
     ],
     areasServed: [
       "Township of Muskoka Lakes",
@@ -390,7 +390,7 @@ export const serviceAreas: ServiceArea[] = [
     intro: [
       "Whistler is one of the few Canadian markets with two genuine peak seasons: winter for the mountain, summer for the bike park and the trail network. That makes the annual calendar more workable than most resort markets, and it makes pricing more complicated.",
       "The defining constraint here is zoning. Whether a property may be let nightly is determined by its zoning and covenants, not by a licence you can apply for after the fact. Owners buying into the market should establish this before purchase, not after.",
-      "Guest expectations are also high. Visitors are paying resort rates and comparing against hotels, so presentation, cleanliness and responsiveness carry more weight than in most markets.",
+      "Guest expectations are also high. Visitors are paying resort rates and comparing against hotels, so presentation, cleanliness and responsiveness carry more weight than in most markets. We do not run a home in Whistler yet, so we would start by confirming your zoning.",
     ],
     areasServed: [
       "Whistler Village and Village North",
