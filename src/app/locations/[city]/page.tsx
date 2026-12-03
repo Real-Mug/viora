@@ -11,7 +11,7 @@ import { ButtonLink } from "@/components/ui/button";
 import { Note } from "@/components/ui/card";
 import { IconInfo, IconMapPin } from "@/components/ui/icons";
 import { Container, Section, SectionHeading } from "@/components/ui/section";
-import { activeServiceAreas, getServiceArea, serviceAreas } from "@/content/locations";
+import { activeServiceAreas, getServiceArea, provinceHub, serviceAreas } from "@/content/locations";
 import { getPost, sortedPosts } from "@/content/posts";
 import { getService } from "@/content/services";
 import { CTA } from "@/lib/config/site";
@@ -57,15 +57,24 @@ export default async function LocationPage({ params }: Params) {
   const area = getServiceArea(city);
   if (!area) notFound();
 
-  const localProperties = await properties.list({ locationSlug: area.slug, pageSize: 3 });
+  const isHub = area.scope === "province";
+  const localProperties = await properties.list({
+    ...(area.propertyQuery ?? { locationSlug: area.slug }),
+    pageSize: isHub ? 6 : 3,
+  });
   const highlighted = area.highlightedServices
     .map(getService)
     .filter((service): service is Service => service !== undefined);
-  const otherAreas = activeServiceAreas().filter((item) => item.slug !== area.slug);
-  // The cornerstone co-hosting guide is the oldest post, so newest-first would
-  // never show it here; pin it first.
-  const cornerstone = getPost("what-is-airbnb-co-hosting");
-  const guides = [cornerstone, ...sortedPosts().filter((post) => post !== cornerstone)]
+  // A province hub links to its cities; a city page links to its province hub
+  // first, then the other cities.
+  const hub = isHub ? undefined : provinceHub(area.province);
+  const otherAreas = isHub
+    ? activeServiceAreas().filter((item) => item.province === area.province)
+    : [...(hub ? [hub] : []), ...activeServiceAreas().filter((item) => item.slug !== area.slug)];
+  // Pinned guides first (the page's own, else the cornerstone co-hosting guide,
+  // which is the oldest post and so never shows up newest-first), then newest.
+  const pinned = (area.guides ?? ["what-is-airbnb-co-hosting"]).map(getPost);
+  const guides = [...new Set([...pinned, ...sortedPosts()])]
     .filter((post) => post !== undefined)
     .slice(0, 3);
 
@@ -91,7 +100,7 @@ export default async function LocationPage({ params }: Params) {
       />
 
       <PageHero
-        eyebrow={`${area.city}, ${PROVINCE_NAMES[area.province]}`}
+        eyebrow={isHub ? "Province-wide" : `${area.city}, ${PROVINCE_NAMES[area.province]}`}
         title={area.heading ?? `Short-term rental management in ${area.city}`}
         description={area.summary}
         breadcrumbs={<Breadcrumbs crumbs={crumbs} />}
@@ -193,7 +202,7 @@ export default async function LocationPage({ params }: Params) {
               <SectionHeading
                 id="local-properties-heading"
                 eyebrow="Properties"
-                title={`Properties in and around ${area.city}`}
+                title={isHub ? `Homes we manage in ${area.city}` : `Properties in and around ${area.city}`}
               />
               <ButtonLink href="/properties" variant="secondary" className="shrink-0">
                 All properties
@@ -217,7 +226,7 @@ export default async function LocationPage({ params }: Params) {
             {otherAreas.length > 0 ? (
               <div>
                 <h3 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-ink">
-                  Other service areas
+                  {isHub ? `${area.city} city guides` : "Other service areas"}
                 </h3>
                 <ul className="mt-4 grid gap-2.5">
                   {otherAreas.map((item) => (
@@ -226,7 +235,7 @@ export default async function LocationPage({ params }: Params) {
                         href={`/locations/${item.slug}`}
                         className="text-[0.9375rem] text-ink-muted underline-offset-4 hover:text-evergreen-800 hover:underline"
                       >
-                        {item.city}
+                        {item.scope === "province" ? `All of ${item.city}` : item.city}
                       </Link>
                     </li>
                   ))}

@@ -8,7 +8,7 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { ArrowRight } from "@/components/ui/button";
 import { IconMapPin } from "@/components/ui/icons";
 import { Container, Section } from "@/components/ui/section";
-import { activeServiceAreas } from "@/content/locations";
+import { activeServiceAreas, provinceHub } from "@/content/locations";
 import { pageMetadata } from "@/lib/seo/metadata";
 import { PROVINCE_NAMES } from "@/lib/types/property";
 import { breadcrumbSchema, graph, webPageSchema, type Crumb } from "@/lib/seo/schema";
@@ -69,6 +69,20 @@ export default function LocationsPage() {
                   >
                     {PROVINCE_NAMES[province as keyof typeof PROVINCE_NAMES]}
                   </h2>
+                  {(() => {
+                    const hub = provinceHub(province as keyof typeof PROVINCE_NAMES);
+                    return hub ? (
+                      <p className="mt-3">
+                        <Link
+                          href={`/locations/${hub.slug}`}
+                          className="inline-flex items-center gap-1.5 text-[0.9375rem] font-medium text-evergreen-800 underline-offset-4 hover:underline"
+                        >
+                          {hub.heading ?? `Short-term rental management in ${hub.city}`}: rules and overview
+                          <ArrowRight />
+                        </Link>
+                      </p>
+                    ) : null;
+                  })()}
 
                   <ul className="mt-5 grid gap-6 md:grid-cols-2">
                     {items.map((area) => (

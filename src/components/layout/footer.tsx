@@ -4,7 +4,7 @@ import { Logo } from "@/components/layout/logo";
 import { ButtonLink } from "@/components/ui/button";
 import { IconMail, IconPhone } from "@/components/ui/icons";
 import { CTA, footerNav, siteConfig } from "@/lib/config/site";
-import { serviceAreas } from "@/content/locations";
+import { activeServiceAreas } from "@/content/locations";
 
 /**
  * Footer.
@@ -17,7 +17,7 @@ import { serviceAreas } from "@/content/locations";
  */
 export function Footer() {
   const { contact, social } = siteConfig;
-  const activeAreas = serviceAreas.filter((area) => area.active);
+  const activeAreas = activeServiceAreas();
   const year = new Date().getFullYear();
 
   return (

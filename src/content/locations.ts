@@ -75,6 +75,114 @@ export const serviceAreas: ServiceArea[] = [
   },
 
   {
+    slug: "kitchener",
+    city: "Kitchener",
+    province: "ON",
+    active: true,
+    propertyQuery: { city: "Kitchener" },
+    guides: ["ontario-short-term-rental-rules", "how-much-does-an-airbnb-co-host-charge-canada"],
+    summary:
+      "Airbnb co-hosting in Kitchener, a city with no short-term rental licence today, where we run a two-bedroom townhome.",
+    intro: [
+      "Kitchener is where we run a modern two-bedroom townhome: three levels, free parking, a workspace and self check-in, minutes from Highway 7/8 and the 401. It is a good example of what works here, and running it is where the notes below come from.",
+      "Kitchener's guests come for the same institutions that drive the rest of Waterloo Region, plus a few of its own. Grand River Hospital and St. Mary's General Hospital are both in Kitchener and bring visiting families and travelling medical staff. Conestoga College's main campus is in Doon, and the tech offices in Downtown Kitchener bring contractors and relocating staff who need a furnished place for weeks rather than nights. Oktoberfest fills the city in October.",
+      "The biggest difference from Waterloo next door is the rulebook. Kitchener decided in 2025 not to license short-term rentals, so the question here is less whether a home may be listed and more how to run it well and stay a good neighbour. For Airbnb management in Kitchener that means clear house rules, quick replies to guests and turnovers that keep the home in good shape.",
+    ],
+    areasServed: [
+      "Downtown Kitchener",
+      "Victoria Park",
+      "Belmont Village",
+      "Forest Heights",
+      "Doon and Pioneer Park",
+      "Stanley Park",
+      "Laurentian Hills",
+      "Huron Park",
+    ],
+    localNotes: [
+      {
+        title: "No City licence, for now",
+        body:
+          "On 23 June 2025 Kitchener City Council decided not to pursue a licensing programme for short-term rentals. When we last checked, in October 2026, there was no newer decision, so there is no City licence, principal-residence rule or night cap. Complaints are handled through existing by-laws such as the Noise By-law and the Property Standards By-law. Council could revisit this, so confirm the current position with the City before you list.",
+      },
+      {
+        title: "No licence does not mean no rules",
+        body:
+          "Zoning, the Ontario Fire Code, your condo documents and your insurance policy all still apply, and so does tax: income tax on what the home earns and, once accommodation revenue passes $30,000 over four calendar quarters, GST/HST registration. A condo declaration can prohibit short stays even where the City does not.",
+      },
+      {
+        title: "Accommodation tax: check before you list",
+        body:
+          "Airbnb's help centre lists a municipal accommodation tax it collects in the Waterloo Regional Tourism District, which includes Kitchener. We could not confirm the short-term rental rate on an official City or Region page, so check your platform's tax settings and ask the City.",
+      },
+      {
+        title: "Townhouses, stairs and winter",
+        body:
+          "Much of Kitchener's rental stock is multi-level townhouses, including the one we run, so stairs need saying plainly in the listing rather than discovered on arrival. Free driveway parking matters to guests driving in on the 401, and snow clearing has to be somebody's named job before December.",
+      },
+    ],
+    highlightedServices: ["airbnb-co-hosting", "short-term-rental-management", "guest-communication", "property-care"],
+    coordinates: { lat: 43.45, lng: -80.49 },
+    heading: "Airbnb co-hosting and management in Kitchener",
+    seoTitle: "Airbnb Management in Kitchener, Ontario",
+    seoDescription:
+      "Airbnb co-hosting and management in Kitchener, Ontario, from the team that runs a townhome here. Kitchener has no rental licence today; here is what applies.",
+  },
+
+  {
+    slug: "waterloo",
+    city: "Waterloo",
+    province: "ON",
+    active: true,
+    propertyQuery: { city: "Waterloo" },
+    guides: ["ontario-short-term-rental-rules", "how-much-does-an-airbnb-co-host-charge-canada"],
+    summary:
+      "Airbnb co-hosting in Waterloo, where a licence, an owner-occupancy rule and a 275-day cap apply, and where we run two homes.",
+    intro: [
+      "Waterloo is where we run two of our homes: a four-bedroom pool house in Clair Hills and a pet-friendly three-bedroom house minutes from the University of Waterloo and Wilfrid Laurier. Both are family-sized homes, which is what this city's guests most often ask for.",
+      "Demand follows the universities and the tech sector rather than tourism. Co-op terms at the University of Waterloo start in January, May and September, Laurier adds its own calendar, and Uptown Waterloo and the research park bring contractors, researchers and relocating staff who stay for weeks. Move-in weekends and convocation bring visiting families.",
+      "Waterloo also has one of the stricter regimes in the region. Before pricing or photos, the first question for an Airbnb co-host in Waterloo is whether your home can be licensed, and that depends on whether you live in it.",
+    ],
+    areasServed: [
+      "Uptown Waterloo",
+      "Clair Hills",
+      "Beechwood",
+      "Laurelwood",
+      "Columbia Forest",
+      "Lakeshore",
+      "Northdale and the university district",
+      "Eastbridge",
+    ],
+    localNotes: [
+      {
+        title: "A licence, and the owner must live there",
+        body:
+          "The City of Waterloo licenses any rental of 30 days or less under its Rental Housing Licensing By-law, revised from 1 July 2026. The owner must live in the unit (the by-law counts people holding at least 33% of the title), and tenants cannot license a short-term rental. Class B covers houses, townhouses and secondary units; Class S covers apartments.",
+      },
+      {
+        title: "275 days a year, 30 days a stay, five bedrooms",
+        body:
+          "A licensed home can be rented for up to 275 days a year, for no more than 30 days per stay, with up to five bedrooms. New Class B licences cost from $460 to $600 and Class S from $520 to $675; renewals cost less. From 1 July 2026 new applications also need a criminal record check, photo ID and a heating appliance inspection or declaration.",
+      },
+      {
+        title: "Over 30 days is a different product",
+        body:
+          "Because the licence turns on the 30-day line, furnished stays of a month or more for co-op students, researchers and relocating staff are a strategy of their own here, not a fallback. They price differently and turn over far less often, and they change which platform, agreement and insurance you should use.",
+      },
+      {
+        title: "Condos need a letter, and the licence comes first",
+        body:
+          "Apartment (Class S) applicants need a letter from the building owner, property manager or condo board confirming short-term rentals are allowed. The by-law also prohibits advertising a short-term rental without a licence, so get the licence before the listing goes live. These rules changed in 2026; confirm the current position with the City.",
+      },
+    ],
+    highlightedServices: ["airbnb-co-hosting", "short-term-rental-management", "revenue-management", "property-care"],
+    coordinates: { lat: 43.46, lng: -80.52 },
+    heading: "Airbnb co-hosting in Waterloo, Ontario",
+    seoTitle: "Airbnb Co-Host in Waterloo, Ontario",
+    seoDescription:
+      "Airbnb co-hosting in Waterloo, Ontario: how the city's licence works, the 275-day cap, and how Viora Hosting runs two homes here. Check current rules first.",
+  },
+
+  {
     slug: "london-ontario",
     city: "London",
     province: "ON",
@@ -429,12 +537,75 @@ export const serviceAreas: ServiceArea[] = [
     seoDescription:
       "Short-term rental management for Whistler owners: zoning-aware advice, two-season operations, turnover coordination and guest support.",
   },
+
+  {
+    slug: "ontario",
+    city: "Ontario",
+    province: "ON",
+    scope: "province",
+    active: true,
+    propertyQuery: { province: "ON" },
+    guides: ["ontario-short-term-rental-rules", "airbnb-taxes-canada", "how-much-does-an-airbnb-co-host-charge-canada"],
+    summary:
+      "Short-term rental management across Ontario, where every city sets its own rules. We run homes in Waterloo, Kitchener and London.",
+    intro: [
+      "Ontario has no single short-term rental law. The province leaves licensing to municipalities, so the rules for an Airbnb in Toronto have little in common with those for a townhouse in Kitchener or a cottage in Muskoka. The homes we run today are in Waterloo, Kitchener and London, and we take on owners anywhere in the province.",
+      "That makes the address the first thing we ask about. Some cities only allow short-term rentals in the home you live in, some cap the nights, and Kitchener has decided not to license them at all. The city guides below cover the places we know best, and our guide to Ontario short-term rental rules compares eight markets side by side.",
+      "Across the province, short-term rental management is the same job: a listing that is accurate, guests who get quick answers, turnovers that hold the standard, and pricing that follows the local calendar rather than a generic one.",
+    ],
+    areasServed: [
+      "Kitchener",
+      "Waterloo",
+      "Cambridge",
+      "London",
+      "Toronto",
+      "Muskoka",
+      "Anywhere else in Ontario, on request",
+    ],
+    localNotes: [
+      {
+        title: "Rules are set city by city",
+        body:
+          "Toronto, Waterloo and London all tie short stays to the home you live in. Toronto caps entire-home rentals at 180 nights a year and Waterloo at 275 days, while Kitchener has no City licence at all. Check the rules for your exact address before you buy or list, and expect them to change.",
+      },
+      {
+        title: "Condo documents can override a licence",
+        body:
+          "The Condominium Authority of Ontario states that condo corporations can restrict short-term rentals through their governing documents. If your declaration or rules prohibit short stays, a City licence will not help.",
+      },
+      {
+        title: "HST and accommodation tax",
+        body:
+          "The CRA requires GST/HST registration once accommodation-sharing revenue passes $30,000 over four calendar quarters, and platforms collect it for hosts who are not registered. Many Ontario cities also charge a municipal accommodation tax, at different rates and not always collected by the platform.",
+      },
+      {
+        title: "Non-compliant rentals lose tax deductions",
+        body:
+          "For tax years after 2023, the CRA denies income-tax deductions for the expenses of a short-term rental that does not meet its municipal or provincial licensing rules, prorated by the days it was non-compliant. Running without a required licence can cost more than the fine.",
+      },
+    ],
+    highlightedServices: ["airbnb-co-hosting", "short-term-rental-management", "vacation-rental-management", "revenue-management"],
+    heading: "Short-term rental management in Ontario",
+    seoTitle: "Short-Term Rental Management in Ontario",
+    seoDescription:
+      "Short-term rental management across Ontario, from the team running homes in Waterloo, Kitchener and London. City rules, licences and tax explained.",
+  },
 ];
 
 export function getServiceArea(slug: string): ServiceArea | undefined {
   return serviceAreas.find((area) => area.slug === slug && area.active);
 }
 
+/** Active city-level pages, for the lists of places around the site. */
 export function activeServiceAreas(): ServiceArea[] {
-  return serviceAreas.filter((area) => area.active);
+  return serviceAreas.filter((area) => area.active && area.scope !== "province");
+}
+
+/** Active province hub pages (e.g. Ontario). */
+export function activeProvinceHubs(): ServiceArea[] {
+  return serviceAreas.filter((area) => area.active && area.scope === "province");
+}
+
+export function provinceHub(province: ServiceArea["province"]): ServiceArea | undefined {
+  return activeProvinceHubs().find((area) => area.province === province);
 }

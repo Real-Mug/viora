@@ -765,7 +765,7 @@ export const posts: Post[] = [
         },
         {
           type: "paragraph",
-          text: "That does not make Kitchener rule-free. Zoning, the Ontario Fire Code, your condo documents, your insurance policy and the tax rules above still apply. A 4% municipal accommodation tax is widely reported across Waterloo Region, but we could not confirm the current rate or who administers it from an official Kitchener or Region page. Check your platform's tax settings and ask the City. Kitchener could also revisit licensing, so it is worth watching. We manage homes in both Kitchener and Waterloo, and our [Waterloo Region page](/locations/waterloo-region) explains the local picture.",
+          text: "That does not make Kitchener rule-free. Zoning, the Ontario Fire Code, your condo documents, your insurance policy and the tax rules above still apply. A 4% municipal accommodation tax is widely reported across Waterloo Region, but we could not confirm the current rate or who administers it from an official Kitchener or Region page. Check your platform's tax settings and ask the City. Kitchener could also revisit licensing, so it is worth watching. We manage homes in both Kitchener and Waterloo, and our [Kitchener](/locations/kitchener) and [Waterloo](/locations/waterloo) pages explain the local picture.",
         },
         { type: "heading", level: 2, text: "London" },
         {

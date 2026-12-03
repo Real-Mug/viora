@@ -7,8 +7,22 @@ import type { Province } from "./property";
 
 export type ServiceArea = {
   slug: string;
+  /** Display name: the city, or the province for a province hub. */
   city: string;
   province: Province;
+  /**
+   * "province" marks a province-wide hub page (e.g. /locations/ontario/). Hubs
+   * are left out of the city lists around the site and link to the city pages
+   * in that province instead. Defaults to "city".
+   */
+  scope?: "city" | "province";
+  /**
+   * Which managed homes the page shows. Defaults to homes whose locationSlug
+   * is this page's slug.
+   */
+  propertyQuery?: { city?: string; province?: Province };
+  /** Blog post slugs to list first under "Guides". */
+  guides?: string[];
   /** True once the team has confirmed they actively take work in this market. */
   active: boolean;
   /** One sentence for the /locations index. */

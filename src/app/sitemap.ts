@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-import { activeServiceAreas } from "@/content/locations";
+import { activeProvinceHubs, activeServiceAreas } from "@/content/locations";
 import { posts } from "@/content/posts";
 import { services } from "@/content/services";
 import { absoluteUrl } from "@/lib/config/env";
@@ -64,7 +64,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     });
   }
 
-  for (const area of activeServiceAreas()) {
+  for (const area of [...activeProvinceHubs(), ...activeServiceAreas()]) {
     entries.push({
       url: absoluteUrl(`/locations/${area.slug}`),
       changeFrequency: "monthly",

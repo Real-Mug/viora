@@ -246,11 +246,14 @@ export function serviceAreaSchema(area: ServiceArea): JsonLd {
     description: area.summary,
     url,
     provider: { "@id": ORG_ID },
-    areaServed: {
-      "@type": "City",
-      name: area.city,
-      containedInPlace: { "@type": "State", name: PROVINCE_NAMES[area.province] },
-    },
+    areaServed:
+      area.scope === "province"
+        ? { "@type": "State", name: PROVINCE_NAMES[area.province] }
+        : {
+            "@type": "City",
+            name: area.city,
+            containedInPlace: { "@type": "State", name: PROVINCE_NAMES[area.province] },
+          },
   };
 }
 
