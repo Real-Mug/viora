@@ -303,7 +303,7 @@ export const propertyRecords: Property[] = [
     },
     status: "active",
     featured: true,
-    seoTitle: "Spacious 3-Bedroom House in Waterloo, Ontario",
+    seoTitle: "Pet-Friendly 3-Bedroom House in Waterloo",
     seoDescription:
       "Pet-friendly three-bedroom house in Waterloo with two living areas, a fenced backyard, workspace and driveway parking. Sleeps six. Managed by Viora Hosting.",
     createdAt: CREATED,
@@ -372,7 +372,7 @@ export const propertyRecords: Property[] = [
     featured: true,
     seoTitle: "3-Bedroom Townhouse in London, Ontario",
     seoDescription:
-      "Three-bedroom townhouse in London, Ontario with two living areas, a gas fireplace, workspace and free parking. Sleeps six.",
+      "Three-bedroom townhouse in London, Ontario with two living areas, a gas fireplace, workspace and free parking. Sleeps six. Managed by Viora Hosting.",
     createdAt: "2026-10-12T00:00:00.000Z",
     updatedAt: "2026-10-12T00:00:00.000Z",
   },

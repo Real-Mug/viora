@@ -349,7 +349,7 @@ export const posts: Post[] = [
     readingMinutes: 8,
     relatedServices: ["airbnb-co-hosting", "short-term-rental-management", "revenue-management"],
     relatedPosts: ["what-is-airbnb-co-hosting", "short-term-rental-management-checklist"],
-    seoTitle: "Airbnb Co-Host Fees in Canada: How Pricing Works",
+    seoTitle: "Airbnb Co-Host Fees in Canada: What You Pay",
     seoDescription:
       "How Airbnb co-host fees work in Canada: percentage, flat and à-la-carte pricing, what the percentage is based on, payout splits and the red flags to avoid.",
     body: [
@@ -675,7 +675,7 @@ export const posts: Post[] = [
       readingMinutes: 12,
       relatedServices: ["short-term-rental-management", "airbnb-co-hosting", "vacation-rental-management"],
       relatedPosts: ["short-term-rental-management-checklist", "what-is-airbnb-co-hosting"],
-      seoTitle: "Ontario Short-Term Rental Rules by City (2026)",
+      seoTitle: "Ontario Short-Term Rental Rules (2026)",
       seoDescription:
         "Ontario short-term rental rules 2026: licences, principal-residence limits, night caps and accommodation tax in seven cities and Muskoka, checked at source.",
       body: [
@@ -918,7 +918,7 @@ export const posts: Post[] = [
     readingMinutes: 9,
     relatedServices: ["short-term-rental-management", "airbnb-co-hosting"],
     relatedPosts: ["short-term-rental-management-checklist", "what-is-airbnb-co-hosting"],
-    seoTitle: "Airbnb Taxes in Canada: Income Tax, HST and MAT",
+    seoTitle: "Airbnb Taxes in Canada: Income Tax and HST",
     seoDescription:
       "Airbnb taxes in Canada explained: T776 vs T2125, the deduction rule for non-compliant rentals, GST/HST, Ontario's accommodation tax and the records to keep.",
     body: [

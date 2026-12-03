@@ -31,14 +31,57 @@ function label(category: string): string | undefined {
   return POST_CATEGORY_LABELS[category as PostCategory];
 }
 
+/**
+ * Hand-written titles and descriptions for categories that have posts. The
+ * generic fallback lowercased labels mid-sentence ("canadian rental market")
+ * and gave every category the same sentence.
+ */
+const CATEGORY_META: Partial<Record<PostCategory, { title: string; description: string }>> = {
+  "co-hosting": {
+    title: "Co-Hosting Guides for Canadian Hosts",
+    description:
+      "Guides on Airbnb co-hosting for Canadian property owners: what a co-host does in Canada, what it costs and how it compares with a property manager.",
+  },
+  "direct-booking": {
+    title: "Direct Booking Guides for Hosts",
+    description:
+      "Guides on taking direct bookings for Canadian short-term rentals: what it takes, what it saves and when staying on Airbnb is the better call.",
+  },
+  "property-operations": {
+    title: "Rental Operations Guides for Hosts",
+    description:
+      "Guides on running a short-term rental in Canada: setup, turnovers between stays, monthly reviews, seasonal maintenance and fixing a weak listing.",
+  },
+  "airbnb-hosting": {
+    title: "Airbnb Hosting Guides for Canadian Hosts",
+    description:
+      "Guides on Airbnb hosting for Canadian owners: tax, local rules, listings and the day-to-day work of running a short-term rental.",
+  },
+  "canadian-rental-market": {
+    title: "Canadian Short-Term Rental Rules and Tax",
+    description:
+      "Guides to the Canadian short-term rental market: Ontario city rules, licensing, GST/HST and income tax, written for Airbnb hosts and owners.",
+  },
+};
+
+function categoryMeta(category: string, name: string) {
+  return (
+    CATEGORY_META[category as PostCategory] ?? {
+      title: `${name} Guides for Canadian Hosts`,
+      description: `Articles on ${name} for Canadian short-term rental owners, from the Viora Hosting team.`,
+    }
+  );
+}
+
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { category } = await params;
   const name = label(category);
   if (!name) return {};
 
+  const meta = categoryMeta(category, name);
   return pageMetadata({
-    title: `${name} Guides for Canadian Hosts`,
-    description: `Articles on ${name.toLowerCase().replace("airbnb", "Airbnb")} for Canadian short-term rental owners, from the Viora Hosting team.`,
+    title: meta.title,
+    description: meta.description,
     path: `/blog/category/${category}`,
     // A category page is a short list of links (77-197 words). Keep it out of
     // the index, and out of the sitemap, but let crawlers follow it to posts.
@@ -66,7 +109,7 @@ export default async function CategoryPage({ params }: Params) {
         data={graph(
           webPageSchema({
             name: `${name} Guides`,
-            description: `Articles on ${name.toLowerCase().replace("airbnb", "Airbnb")} for Canadian short-term rental owners.`,
+            description: categoryMeta(category, name).description,
             path: `/blog/category/${category}`,
             crumbs,
           }),
@@ -77,7 +120,7 @@ export default async function CategoryPage({ params }: Params) {
       <PageHero
         eyebrow="Resources"
         title={name}
-        description={`Everything we have written on ${name.toLowerCase().replace("airbnb", "Airbnb")}.`}
+        description={categoryMeta(category, name).description}
         breadcrumbs={<Breadcrumbs crumbs={crumbs} />}
       />
 

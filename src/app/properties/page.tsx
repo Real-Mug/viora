@@ -21,9 +21,9 @@ const crumbs: Crumb[] = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "Short-Term Rental Properties in Canada",
+  title: "Short-Term Rental Homes We Manage in Ontario",
   description:
-    "Browse the short-term rental properties managed by Viora Hosting across Canada. Filter by location, property type, guests, bedrooms and amenities.",
+    "Homes run by Viora Hosting in Waterloo, Kitchener and London, Ontario. See photos, amenities and guest capacity, then view the listing on Airbnb.",
   path: "/properties",
 });
 

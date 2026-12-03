@@ -30,7 +30,7 @@ export const serviceAreas: ServiceArea[] = [
     summary:
       "Co-hosting and short-term rental management across Kitchener, Waterloo and Cambridge - the market our own managed properties sit in.",
     intro: [
-      "Waterloo Region is where most of the homes we manage are: a townhome in Kitchener, a family house in Waterloo and a four-bedroom pool house in Clair Hills, all run by the team that would run yours. Everything below comes from operating here rather than from a market report.",
+      "Waterloo Region is where most of the homes we manage are: a townhome in Kitchener, a family house in Waterloo and a four-bedroom pool house in Clair Hills, all run by the team that would run yours. That is Airbnb property management for Kitchener-Waterloo as we actually do it, and everything below comes from operating here rather than from a market report.",
       "Demand is unusual for a mid-sized Ontario market because it is driven by institutions rather than tourism. The University of Waterloo's co-op calendar moves students in and out on four-month cycles, Wilfrid Laurier and Conestoga add their own terms, and the tech corridor around Uptown Waterloo brings contractors and relocating staff who need somewhere furnished for weeks rather than nights. Grand River Hospital and St Mary's add a steady stream of visiting families and travelling medical staff.",
       "That mix rewards a different strategy from a cottage or a downtown Toronto condo. The strongest months here are rarely the ones a nightly-rate model would predict, and for many properties a blend of longer stays and shorter gaps earns more than chasing weekend bookings.",
     ],
@@ -69,9 +69,9 @@ export const serviceAreas: ServiceArea[] = [
     highlightedServices: ["airbnb-co-hosting", "short-term-rental-management", "revenue-management", "property-care"],
     coordinates: { lat: 43.4516, lng: -80.4925 },
     heading: "Airbnb co-hosting in Kitchener, Waterloo and Cambridge",
-    seoTitle: "Airbnb Co-Hosting in Kitchener and Waterloo",
+    seoTitle: "Airbnb Co-Hosting in Kitchener-Waterloo",
     seoDescription:
-      "Short-term rental co-hosting across Kitchener, Waterloo and Cambridge. Licensing-aware operations, mid-term stay strategy and turnovers run by a local team.",
+      "Airbnb co-hosting and rental management in Kitchener, Waterloo and Cambridge, from the team that runs three homes here. Waterloo and Kitchener rules explained.",
   },
 
   {
@@ -121,8 +121,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     highlightedServices: ["airbnb-co-hosting", "short-term-rental-management", "guest-communication", "property-care"],
     coordinates: { lat: 42.9849, lng: -81.2453 },
-    heading: "Airbnb co-hosting in London, Ontario",
-    seoTitle: "Airbnb Co-Hosting in London, Ontario",
+    heading: "Airbnb management and co-hosting in London, Ontario",
+    seoTitle: "Airbnb Management in London, Ontario",
     seoDescription:
       "Airbnb co-hosting and short-term rental management in London, Ontario: licensing-aware operations, guest support, turnovers and a local home we manage.",
   },

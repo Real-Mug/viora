@@ -22,7 +22,7 @@ export const metadata: Metadata = pageMetadata({
   // is not applied to the root segment, so the brand has to be explicit here.
   title: "Airbnb Management & Co-Hosting in Canada | Viora Hosting",
   description:
-    "Airbnb co-hosting and short-term rental management for owners anywhere in Canada. Guests, cleaning, pricing and reporting handled. Free property assessment.",
+    "Airbnb co-hosting and short-term rental management across Canada, with homes run in Waterloo, Kitchener and London, Ontario. Free property assessment.",
   path: "/",
 });
 

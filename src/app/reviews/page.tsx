@@ -21,7 +21,7 @@ const crumbs: Crumb[] = [
 export const metadata: Metadata = pageMetadata({
   title: "Reviews from Guests and Property Owners",
   description:
-    "Reviews of Viora Hosting properties and our co-hosting service, grouped by property and published with their source attached.",
+    "Guest ratings and reviews for the Viora Hosting homes in Waterloo, Kitchener and London, Ontario, each shown with its source attached.",
   path: "/reviews",
 });
 
