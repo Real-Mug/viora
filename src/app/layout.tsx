@@ -92,7 +92,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
         <Footer />
 
-        <WhatsAppButton />
+        {/* A top-level landmark, so screen-reader users can find it. */}
+        <aside aria-label="Chat on WhatsApp">
+          <WhatsAppButton />
+        </aside>
 
         <CookieBanner />
         <Analytics />

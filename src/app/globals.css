@@ -29,7 +29,7 @@
   --color-brass-300: #dcbb7e;
   --color-brass-400: #cea057;
   --color-brass-500: #b98a4b;
-  --color-brass-600: #9d7040;
+  --color-brass-600: #8a6034; /* 5.2:1 on linen-100, 4.8:1 on linen-200 (WCAG AA text) */
   --color-brass-700: #7d5735;
   --color-brass-800: #664731;
   --color-brass-900: #563c2c;
@@ -41,7 +41,7 @@
   --color-linen-300: #e6e1d7;
   --color-linen-400: #cdc6b9;
   --color-linen-500: #a9a294;
-  --color-linen-600: #7d766a;
+  --color-linen-600: #6e675c; /* 5.3:1 on linen-100, 4.9:1 on linen-200 (WCAG AA text) */
   --color-linen-700: #5a544b;
   --color-linen-800: #3a3631;
   --color-linen-900: #23211e;

@@ -418,7 +418,7 @@ export default async function PropertyPage({ params }: Params) {
             </div>
 
             {/* Sticky stay panel */}
-            <aside
+            <div
               id="stay-panel"
               className="pb-20 lg:sticky lg:top-[calc(var(--header-height)+1.5rem)] lg:pb-0"
             >
@@ -451,7 +451,7 @@ export default async function PropertyPage({ params }: Params) {
                   </Link>
                 </div>
               </div>
-            </aside>
+            </div>
           </div>
         </Container>
       </Section>

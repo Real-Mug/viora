@@ -86,7 +86,7 @@ export default function OwnerBillingPage() {
               </p>
             </div>
 
-            <aside className="grid content-start gap-5">
+            <div className="grid content-start gap-5">
               <div className="rounded-[var(--radius-panel)] border border-line bg-surface-raised p-6">
                 <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-ink">
                   Your billing
@@ -129,7 +129,7 @@ export default function OwnerBillingPage() {
                 </Link>
                 .
               </p>
-            </aside>
+            </div>
           </div>
         </Container>
       </Section>

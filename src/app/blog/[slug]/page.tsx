@@ -98,12 +98,12 @@ function Block({ block }: { block: PostBlock }) {
       );
     case "callout":
       return (
-        <aside className="rounded-[var(--radius-card)] border border-brass-200 bg-brass-50 p-5 not-prose">
+        <div className="rounded-[var(--radius-card)] border border-brass-200 bg-brass-50 p-5 not-prose">
           <p className="font-sans text-[0.9375rem] font-semibold text-brass-900">{block.title}</p>
           <p className="mt-2 text-[0.9375rem] leading-relaxed text-brass-900/85">
             <Inline text={block.text} />
           </p>
-        </aside>
+        </div>
       );
     case "quote":
       return (

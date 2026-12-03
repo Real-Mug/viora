@@ -109,7 +109,7 @@ export default async function ServicePage({ params }: Params) {
               ))}
             </div>
 
-            <aside>
+            <div>
               <div className="rounded-[var(--radius-panel)] border border-line bg-surface-raised p-6 shadow-subtle sm:p-7">
                 <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-brass-700">
                   Who this suits
@@ -132,7 +132,7 @@ export default async function ServicePage({ params }: Params) {
                   </p>
                 </div>
               </div>
-            </aside>
+            </div>
           </div>
         </Container>
       </Section>

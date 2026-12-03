@@ -85,7 +85,7 @@ export function Footer() {
                       href={profile.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-sm text-ink-muted underline-offset-4 hover:text-evergreen-800 hover:underline"
+                      className="flex min-h-11 items-center text-sm text-ink-muted underline-offset-4 hover:text-evergreen-800 hover:underline sm:min-h-0"
                     >
                       {profile.label}
                     </a>
@@ -128,7 +128,8 @@ export function Footer() {
                 <li key={area.slug}>
                   <Link
                     href={`/locations/${area.slug}`}
-                    className="text-sm text-ink-muted underline-offset-4 transition-colors hover:text-evergreen-800 hover:underline"
+                    // 44 px tall on touch screens (WCAG 2.5.8); compact on desktop.
+                    className="flex min-h-11 items-center text-sm text-ink-muted underline-offset-4 transition-colors hover:text-evergreen-800 hover:underline sm:min-h-0"
                   >
                     {area.city}
                   </Link>

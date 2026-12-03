@@ -159,7 +159,7 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <aside className="lg:pt-2">
+            <div className="lg:pt-2">
               <div className="overflow-hidden rounded-[var(--radius-panel)] border border-line">
                 <Image
                   src="/images/editorial/waterloo-region-home.webp"
@@ -190,7 +190,7 @@ export default function AboutPage() {
                   </ul>
                 </div>
               ) : null}
-            </aside>
+            </div>
           </div>
         </Container>
       </Section>

@@ -70,7 +70,7 @@ export default function BecomeAHostPage() {
               <HostLeadForm />
             </div>
 
-            <aside className="lg:sticky lg:top-[calc(var(--header-height)+1.5rem)] lg:self-start">
+            <div className="lg:sticky lg:top-[calc(var(--header-height)+1.5rem)] lg:self-start">
               <div className="rounded-[var(--radius-panel)] border border-line bg-surface-raised p-6 shadow-subtle sm:p-7">
                 <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-brass-700">
                   What happens next
@@ -133,7 +133,7 @@ export default function BecomeAHostPage() {
                   </p>
                 </div>
               ) : null}
-            </aside>
+            </div>
           </div>
         </Container>
       </Section>
