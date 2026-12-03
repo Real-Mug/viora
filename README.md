@@ -256,8 +256,8 @@ there is no fake dashboard UI.
 - Icons are inline SVG; no icon package.
 - Zero third-party scripts unless `NEXT_PUBLIC_GA_MEASUREMENT_ID` is set **and**
   the visitor accepts cookies.
-- Images carry explicit dimensions; the hero and first card row are `priority`,
-  everything else is lazy.
+- Images carry explicit dimensions; the hero (and the mobile cover photo on a
+  property page) is `priority`, everything else is lazy.
 - Long-cache headers for fingerprinted assets, no-cache for HTML (`vercel.json`;
   `deploy/apache/.htaccess` on Apache).
 
@@ -307,8 +307,8 @@ pause control. Adding the two files turns it on; no code change is needed.
 - The photograph is the `poster` and stays the LCP element. The video is not in
   the initial markup: it mounts after the `load` event on `requestIdleCallback`,
   so it never competes for bandwidth during the load Core Web Vitals measures.
-- It does not load at all under `prefers-reduced-motion`, on `Save-Data`, or on
-  a 2g connection. The still photograph *is* the reduced-motion experience.
+- It does not load at all on screens narrower than 768 px, under
+  `prefers-reduced-motion`, on `Save-Data`, or on a 2g/3g connection. The still photograph *is* the reduced-motion experience.
 - A missing or undecodable file retires the element and leaves the poster up.
 - The pause control is required, not decorative: a background clip that cannot
   be stopped fails WCAG 2.2.2 once it runs past five seconds.

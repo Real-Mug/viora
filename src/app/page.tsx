@@ -157,7 +157,7 @@ export default async function HomePage() {
             <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {showcase.map((property, index) => (
                 <Reveal key={property.id} delay={index * 90} className="h-full">
-                  <PropertyCard property={property} priority={index === 0} className="h-full" />
+                  <PropertyCard property={property} className="h-full" />
                 </Reveal>
               ))}
             </div>

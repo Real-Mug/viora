@@ -14,6 +14,8 @@ import { withBasePath } from "@/lib/config/env";
  * Core Web Vitals measures.
  *
  * It declines to load at all when:
+ *   - the screen is narrower than 768 px. On a phone the clip is a 2.2 MB
+ *     decoration behind text, so the photograph alone is shown.
  *   - the visitor prefers reduced motion. The still photograph is the reduced
  *     -motion experience; a paused video that they must start is not.
  *   - the connection reports Save-Data, or 2g/3g. A background decoration is
@@ -36,6 +38,11 @@ function prefersReducedMotion(): boolean {
     typeof window.matchMedia === "function" &&
     window.matchMedia("(prefers-reduced-motion: reduce)").matches
   );
+}
+
+/** Phones and small tablets in portrait: below the md breakpoint. */
+function isSmallScreen(): boolean {
+  return typeof window.matchMedia === "function" && window.matchMedia("(max-width: 767px)").matches;
 }
 
 /** Save-Data, or a connection too slow to spend megabytes on decoration. */
@@ -93,7 +100,7 @@ export function HeroVideo({ mp4, webm }: Props) {
   const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
-    if (prefersReducedMotion() || connectionIsExpensive()) return;
+    if (isSmallScreen() || prefersReducedMotion() || connectionIsExpensive()) return;
     return whenIdle(() => setMounted(true));
   }, []);
 

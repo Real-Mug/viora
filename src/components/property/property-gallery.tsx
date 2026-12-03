@@ -50,7 +50,11 @@ export function PropertyGallery({ images, propertyName }: { images: PropertyImag
             image={cover}
             index={0}
             onOpen={open}
-            priority
+            // Not preloaded: a preload has no media query, so phones (where
+            // this grid is display:none) downloaded the 1200w file for nothing.
+            // Lazy + high priority loads it straight after layout on desktop
+            // and never on phones.
+            fetchPriority="high"
             sizes="(min-width: 1280px) 620px, 50vw"
             className="col-span-2 row-span-2 aspect-[4/3] rounded-l-[var(--radius-panel)]"
           />
@@ -79,7 +83,9 @@ export function PropertyGallery({ images, propertyName }: { images: PropertyImag
             image={image}
             index={index}
             onOpen={open}
+            // Phones are the slower side, so the mobile cover keeps the preload.
             priority={index === 0}
+            fetchPriority={index === 0 ? "high" : undefined}
             sizes="88vw"
             className="aspect-[4/3] w-[88vw] shrink-0 rounded-[var(--radius-card)]"
           />
@@ -105,6 +111,7 @@ function GalleryTile({
   className,
   sizes,
   priority,
+  fetchPriority,
   more,
 }: {
   image: PropertyImage;
@@ -113,6 +120,7 @@ function GalleryTile({
   className?: string;
   sizes: string;
   priority?: boolean;
+  fetchPriority?: "high" | "low" | "auto";
   more?: number;
 }) {
   return (
@@ -131,6 +139,7 @@ function GalleryTile({
         fill
         sizes={sizes}
         priority={priority}
+        fetchPriority={fetchPriority}
         loading={priority ? undefined : "lazy"}
         className="object-cover"
       />
