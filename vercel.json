@@ -4,6 +4,9 @@
     { "source": "/list-your-property", "destination": "/become-a-host/", "permanent": true },
     { "source": "/list-your-property/", "destination": "/become-a-host/", "permanent": true }
   ],
+  "rewrites": [
+    { "source": "/google115affaead27385c.html", "destination": "/google115affaead27385c/" }
+  ],
   "headers": [
     {
       "source": "/(.*)",
