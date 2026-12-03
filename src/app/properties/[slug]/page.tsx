@@ -210,6 +210,10 @@ export default async function PropertyPage({ params }: Params) {
                           Your browser does not support embedded video.
                         </video>
                       ) : (
+                        // The live CSP has frame-src 'none' (no property has an
+                        // embedded video yet). Before adding a YouTube or Vimeo
+                        // video, add https://www.youtube-nocookie.com or
+                        // https://player.vimeo.com to frame-src in vercel.json.
                         <iframe
                           key={video.src}
                           src={video.src}

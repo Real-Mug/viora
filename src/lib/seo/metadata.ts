@@ -115,7 +115,10 @@ export const rootMetadata: Metadata = {
   // Metadata icon and manifest URLs are emitted verbatim, so they are the one
   // place that needs the deployment sub-path applied by hand.
   icons: {
-    icon: [{ url: withBasePath("/favicon.svg"), type: "image/svg+xml" }],
+    icon: [
+      { url: withBasePath("/favicon.ico"), sizes: "48x48" },
+      { url: withBasePath("/favicon.svg"), type: "image/svg+xml" },
+    ],
     apple: [{ url: withBasePath("/images/brand/apple-touch-icon.png"), sizes: "180x180" }],
   },
   manifest: withBasePath("/site.webmanifest"),

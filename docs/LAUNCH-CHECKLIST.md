@@ -102,7 +102,12 @@ In `src/lib/config/site.ts`:
       `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` for the meta-tag method)
 - [ ] Submit `/sitemap.xml`
 - [ ] Test a property page and a service page in the Rich Results Test
-- [ ] If using GA4: set `NEXT_PUBLIC_GA_MEASUREMENT_ID`, then confirm the cookie
+- [ ] If using GA4: set `NEXT_PUBLIC_GA_MEASUREMENT_ID` **and** add Google's
+      hosts back to the Content-Security-Policy in `vercel.json` (they were
+      removed while GA4 is off): `script-src https://www.googletagmanager.com`;
+      `img-src https://www.google-analytics.com https://www.googletagmanager.com`;
+      `connect-src https://*.google-analytics.com https://*.analytics.google.com
+      https://www.googletagmanager.com`. Then confirm the cookie
       banner appears, that declining loads no script, and that accepting does
 - [ ] Mark the conversions you care about in GA4: `lead_form_submitted`,
       `contact_submitted`, `book_direct_click`, `airbnb_click`
