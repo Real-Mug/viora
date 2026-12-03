@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 import { activeServiceAreas } from "@/content/locations";
-import { posts, usedCategories } from "@/content/posts";
+import { posts } from "@/content/posts";
 import { services } from "@/content/services";
 import { absoluteUrl } from "@/lib/config/env";
 import { properties } from "@/lib/data";
@@ -81,14 +81,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     });
   }
 
-  for (const category of usedCategories()) {
-    entries.push({
-      url: absoluteUrl(`/blog/category/${category}`),
-      lastModified: latest(posts.filter((post) => post.category === category).map(postDate)),
-      changeFrequency: "weekly",
-      priority: 0.4,
-    });
-  }
+  // Blog category pages are noindex (thin link lists), so they are not listed.
 
   for (const post of posts) {
     entries.push({

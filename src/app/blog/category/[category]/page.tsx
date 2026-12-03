@@ -40,6 +40,9 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     title: `${name} Guides for Canadian Hosts`,
     description: `Articles on ${name.toLowerCase().replace("airbnb", "Airbnb")} for Canadian short-term rental owners, from the Viora Hosting team.`,
     path: `/blog/category/${category}`,
+    // A category page is a short list of links (77-197 words). Keep it out of
+    // the index, and out of the sitemap, but let crawlers follow it to posts.
+    noindex: "follow",
   });
 }
 

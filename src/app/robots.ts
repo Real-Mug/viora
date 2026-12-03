@@ -28,6 +28,5 @@ export default function robots(): MetadataRoute.Robots {
       },
     ],
     ...(env.noindex ? {} : { sitemap: absoluteUrl("/sitemap.xml") }),
-    host: absoluteUrl("/"),
   };
 }

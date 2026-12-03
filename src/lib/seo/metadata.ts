@@ -19,8 +19,12 @@ export type PageMetadataInput = {
   path: string;
   /** Social share image, site-relative. Defaults to the brand card. */
   image?: { url: string; alt: string; width?: number; height?: number };
-  /** Set for pages that should stay out of the index (thank-you pages etc.). */
-  noindex?: boolean;
+  /**
+   * Keep the page out of the index. `true` also stops links being followed
+   * (thank-you pages etc.); `"follow"` keeps the page out of the index but
+   * lets crawlers follow its links (thin listing pages).
+   */
+  noindex?: boolean | "follow";
   type?: "website" | "article";
   publishedTime?: string;
   modifiedTime?: string;
@@ -58,8 +62,10 @@ export function pageMetadata({
     },
     // env.noindex keeps an entire deployment out of the index (the Pages
     // mirror); the per-page flag keeps single routes out of it.
-    robots: noindex || env.noindex
+    robots: env.noindex || noindex === true
       ? { index: false, follow: false, nocache: true }
+      : noindex === "follow"
+      ? { index: false, follow: true }
       : {
           index: true,
           follow: true,
