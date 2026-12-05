@@ -13,7 +13,12 @@ author is that account's owner. The repo is public, so never commit secrets,
 street addresses or precise coordinates. The old GitHub Pages mirror is
 retired.
 
-A Next.js 15 (App Router) + TypeScript + Tailwind v4 site, built to ship today as a
+Vercel serves the static export in `out/` as plain files (`vercel.json` sets
+`framework: null` and `outputDirectory: out`), not through its Next.js
+integration, so production is exactly the export that `npm run audit:site`
+checks, including the per-page CSP added by `postbuild`.
+
+A Next.js 16 (App Router) + TypeScript + Tailwind v4 site, built to ship today as a
 static export to Hostinger and to grow into a direct-booking platform without a
 rewrite.
 
