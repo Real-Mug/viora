@@ -71,8 +71,14 @@ export function ContactForm({ sourcePath = "/contact" }: { sourcePath?: string }
   const [status, setStatus] = useState<"idle" | "submitting" | "sent" | "error">("idle");
   const [formError, setFormError] = useState("");
   const [started, setStarted] = useState(false);
-  const renderedAt = useRef(Date.now());
+  // When the form appeared, for the too-fast-to-be-human check. Stamped once on
+  // mount: `useRef(Date.now())` would call Date.now() on every render.
+  const renderedAt = useRef(0);
   const summaryRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    renderedAt.current = Date.now();
+  }, []);
 
   // Pre-fill from a property enquiry link. Values are read from the URL and are
   // therefore untrusted: they are only ever inserted as React text content,

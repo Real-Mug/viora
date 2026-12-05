@@ -50,7 +50,7 @@ export function PropertyCard({
             alt={cover.alt}
             fill
             sizes={sizes}
-            priority={priority}
+            preload={priority}
             loading={priority ? undefined : "lazy"}
             className="object-cover transition-transform duration-700 [transition-timing-function:var(--ease-out-quint)] group-hover:scale-[1.04]"
           />

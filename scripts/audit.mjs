@@ -87,11 +87,15 @@ async function main() {
   const linkedTo = new Set();
   const allPages = new Set();
 
+  // Every copy of the not-found page. Next 16 also exports it at /_not-found/
+  // (identical to 404.html, and noindex), so it gets the same exemptions.
+  const NOT_FOUND_PAGES = new Set(["/404.html", "/404/", "/_not-found/"]);
+
   for (const file of files) {
     const page = urlFor(file);
     if (NOT_A_PAGE.test(page)) continue;
     const html = await readFile(file, "utf8");
-    const is404 = page === "/404.html" || page === "/404/";
+    const is404 = NOT_FOUND_PAGES.has(page);
     allPages.add(page);
 
     /* --- Title ---------------------------------------------------------- */
@@ -199,7 +203,7 @@ async function main() {
 
   /* --- Orphan pages ------------------------------------------------------- */
   for (const page of allPages) {
-    if (page === "/" || page === "/404.html" || page === "/404/") continue;
+    if (page === "/" || NOT_FOUND_PAGES.has(page)) continue;
     if (!linkedTo.has(page)) warn(page, "orphan: no internal page links to it");
   }
 

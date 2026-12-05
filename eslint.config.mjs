@@ -1,6 +1,5 @@
-import { dirname } from "node:path";
-import { fileURLToPath } from "node:url";
-import { FlatCompat } from "@eslint/eslintrc";
+import nextVitals from "eslint-config-next/core-web-vitals";
+import nextTs from "eslint-config-next/typescript";
 
 /**
  * ESLint flat config.
@@ -10,14 +9,10 @@ import { FlatCompat } from "@eslint/eslintrc";
  * a prompt in CI hangs the job rather than failing it. That is why the lint
  * step was absent from the workflow.
  *
- * `next lint` is deprecated in Next 15.5, so the script calls the ESLint CLI
- * directly and this file supplies the Next rules through FlatCompat, which
- * bridges the older shareable-config format that eslint-config-next still uses.
+ * Next 16 removed `next lint`, so the script calls the ESLint CLI directly.
+ * eslint-config-next 16 ships native flat configs, which are spread in below
+ * (the FlatCompat bridge that Next 15 needed is gone).
  */
-const compat = new FlatCompat({
-  baseDirectory: dirname(fileURLToPath(import.meta.url)),
-});
-
 const config = [
   {
     ignores: [
@@ -30,7 +25,8 @@ const config = [
     ],
   },
 
-  ...compat.extends("next/core-web-vitals", "next/typescript"),
+  ...nextVitals,
+  ...nextTs,
 
   {
     rules: {
@@ -53,6 +49,16 @@ const config = [
        * it is a considered choice, so warn rather than error.
        */
       "@next/next/no-img-element": "warn",
+
+      /**
+       * New in eslint-plugin-react-hooks 7 (eslint-config-next 16) and aimed at
+       * React Compiler, which this project does not use. Every hit here is a
+       * deliberate post-hydration read of browser-only state - consent in
+       * localStorage, matchMedia, URL params, a missing IntersectionObserver -
+       * which cannot happen during render without the static HTML failing to
+       * hydrate. Setting state from those effects is the correct pattern.
+       */
+      "react-hooks/set-state-in-effect": "off",
     },
   },
 

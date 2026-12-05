@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 import {
   CheckboxField,
@@ -98,8 +98,14 @@ export function HostLeadForm({ sourcePath = "/become-a-host" }: { sourcePath?: s
   const [status, setStatus] = useState<"idle" | "submitting" | "sent" | "error">("idle");
   const [formError, setFormError] = useState("");
   const [started, setStarted] = useState(false);
-  const renderedAt = useRef(Date.now());
+  // When the form appeared, for the too-fast-to-be-human check. Stamped once on
+  // mount: `useRef(Date.now())` would call Date.now() on every render.
+  const renderedAt = useRef(0);
   const summaryRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    renderedAt.current = Date.now();
+  }, []);
 
   const set = (key: keyof State) => (value: string) => {
     setValues((current) => ({ ...current, [key]: value }));

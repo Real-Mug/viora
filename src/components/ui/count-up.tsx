@@ -98,8 +98,10 @@ export function CountUp({
       {/*
         Before the intro runs, render the final value rather than zero: it is
         what a crawler, a reader with scripting off, and the no-observer
-        fallback all need to see.
+        fallback all need to see. The ref read is deliberate: while the rAF loop
+        owns the text, a state flip here would re-render and flash an empty span.
       */}
+      {/* eslint-disable-next-line react-hooks/refs */}
       {introDone || !introStarted.current ? format(value) : null}
     </span>
   );

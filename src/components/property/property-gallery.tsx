@@ -138,7 +138,7 @@ function GalleryTile({
         alt={image.alt}
         fill
         sizes={sizes}
-        priority={priority}
+        preload={priority}
         fetchPriority={fetchPriority}
         loading={priority ? undefined : "lazy"}
         className="object-cover"
@@ -250,7 +250,7 @@ function Lightbox({
             fill
             sizes="(min-width: 1024px) 1024px, 100vw"
             className="object-contain"
-            priority
+            preload
           />
         </div>
 

@@ -36,6 +36,10 @@
       "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
     },
     {
+      "source": "/(.*)__next\\.(.*)",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+    },
+    {
       "source": "/\\.nojekyll",
       "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
     }
