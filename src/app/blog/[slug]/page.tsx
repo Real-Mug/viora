@@ -6,6 +6,7 @@ import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { CtaBand } from "@/components/marketing/sections";
 import { JsonLd } from "@/components/seo/json-ld";
 import { Badge } from "@/components/ui/badge";
+import { InlineLinks as Inline } from "@/components/ui/inline-links";
 import { Container, Section } from "@/components/ui/section";
 import { getPost, posts, relatedPosts } from "@/content/posts";
 import { getService } from "@/content/services";
@@ -51,28 +52,6 @@ const dateFormatter = new Intl.DateTimeFormat("en-CA", {
  * Blocks carry plain text, never HTML, so nothing here needs to inject markup -
  * which removes the usual injection surface of a blog rendering layer.
  */
-
-/**
- * Turns `[label](/internal/path)` in block text into a site link. Only paths
- * starting with "/" match, so external URLs and anything else stay plain text
- * and the no-HTML guarantee above still holds.
- */
-function Inline({ text }: { text: string }) {
-  return (
-    <>
-      {text.split(/(\[[^\]]+\]\(\/[^)\s]*\))/g).map((part, index) => {
-        const match = part.match(/^\[([^\]]+)\]\((\/[^)\s]*)\)$/);
-        return match ? (
-          <Link key={index} href={match[2]!}>
-            {match[1]}
-          </Link>
-        ) : (
-          part
-        );
-      })}
-    </>
-  );
-}
 
 function Block({ block }: { block: PostBlock }) {
   switch (block.type) {

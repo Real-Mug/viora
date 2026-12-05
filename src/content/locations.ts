@@ -31,7 +31,7 @@ export const serviceAreas: ServiceArea[] = [
       "Co-hosting and short-term rental management across Kitchener, Waterloo and Cambridge - the market our own managed properties sit in.",
     intro: [
       "Waterloo Region is where most of the homes we manage are: a townhome in Kitchener, a family house in Waterloo and a four-bedroom pool house in Clair Hills, all run by the team that would run yours. That is Airbnb property management for Kitchener-Waterloo as we actually do it, and everything below comes from operating here rather than from a market report.",
-      "Demand is unusual for a mid-sized Ontario market because it is driven by institutions rather than tourism. The University of Waterloo's co-op calendar moves students in and out on four-month cycles, Wilfrid Laurier and Conestoga add their own terms, and the tech corridor around Uptown Waterloo brings contractors and relocating staff who need somewhere furnished for weeks rather than nights. Grand River Hospital and St Mary's add a steady stream of visiting families and travelling medical staff.",
+      "Demand is unusual for a mid-sized Ontario market because it is driven by institutions rather than tourism. The University of Waterloo's co-op calendar moves students in and out on four-month cycles, Wilfrid Laurier and Conestoga add their own terms, and the tech corridor around Uptown Waterloo brings contractors and relocating staff who need somewhere furnished for weeks rather than nights. The hospitals of the Waterloo Regional Health Network (the former Grand River and St. Mary's) add a steady stream of visiting families and travelling medical staff.",
       "That mix rewards a different strategy from a cottage or a downtown Toronto condo. The strongest months here are rarely the ones a nightly-rate model would predict, and for many properties a blend of longer stays and shorter gaps earns more than chasing weekend bookings.",
     ],
     areasServed: [
@@ -53,7 +53,7 @@ export const serviceAreas: ServiceArea[] = [
       {
         title: "Stays over 30 days are a different product, not a fallback",
         body:
-          "Because Waterloo's licensing regime turns on the 30-day line, and because co-op terms and contract work run in months, mid-term furnished stays are a deliberate strategy here rather than what you do when nightly bookings dry up. They price differently, turn over far less often and attract a steadier guest - but they also change which platform, agreement and insurance you should be using.",
+          "Because Waterloo's licensing regime turns on the 30-day line, and because co-op terms and contract work run in months, mid-term furnished stays are a deliberate strategy here rather than what you do when nightly bookings dry up. They price differently, turn over far less often and attract a steadier guest - but they also change which platform, agreement and insurance you should be using. In the City of Waterloo they are not licence-free either: a rental of more than 30 days in a house, townhouse or other low-rise unit needs a long-term rental licence. Our [guide to mid-term rentals in Kitchener-Waterloo](/blog/mid-term-rentals-kitchener-waterloo) covers the details.",
       },
       {
         title: "The calendar follows the universities, not the summer",
@@ -85,7 +85,7 @@ export const serviceAreas: ServiceArea[] = [
       "Airbnb co-hosting in Kitchener, a city with no short-term rental licence today, where we run a two-bedroom townhome.",
     intro: [
       "Kitchener is where we run a modern two-bedroom townhome: three levels, free parking, a workspace and self check-in, minutes from Highway 7/8 and the 401. It is a good example of what works here, and running it is where the notes below come from.",
-      "Kitchener's guests come for the same institutions that drive the rest of Waterloo Region, plus a few of its own. Grand River Hospital and St. Mary's General Hospital are both in Kitchener and bring visiting families and travelling medical staff. Conestoga College's main campus is in Doon, and the tech offices in Downtown Kitchener bring contractors and relocating staff who need a furnished place for weeks rather than nights. Oktoberfest fills the city in October.",
+      "Kitchener's guests come for the same institutions that drive the rest of Waterloo Region, plus a few of its own. Both main hospitals of the Waterloo Regional Health Network are in Kitchener - WRHN @ Midtown (formerly Grand River Hospital) and WRHN @ Queen's Blvd. (formerly St. Mary's) - and bring visiting families and travelling medical staff. Conestoga College's main campus is in Doon, and the tech offices in Downtown Kitchener bring contractors and relocating staff who need a furnished place for weeks rather than nights. Oktoberfest fills the city in October.",
       "The biggest difference from Waterloo next door is the rulebook. Kitchener decided in 2025 not to license short-term rentals, so the question here is less whether a home may be listed and more how to run it well and stay a good neighbour. For Airbnb management in Kitchener that means clear house rules, quick replies to guests and turnovers that keep the home in good shape.",
     ],
     areasServed: [
@@ -166,7 +166,7 @@ export const serviceAreas: ServiceArea[] = [
       {
         title: "Over 30 days is a different product",
         body:
-          "Because the licence turns on the 30-day line, furnished stays of a month or more for co-op students, researchers and relocating staff are a strategy of their own here, not a fallback. They price differently and turn over far less often, and they change which platform, agreement and insurance you should use.",
+          "Because the short-term licence turns on the 30-day line, furnished stays of a month or more for co-op students, researchers and relocating staff are a strategy of their own here, not a fallback. They are not licence-free: the City requires a long-term rental licence for any rental of more than 30 days outside large apartment buildings (Class A if you do not live there, from $520 new). Our [guide to mid-term rentals in Kitchener-Waterloo](/blog/mid-term-rentals-kitchener-waterloo) covers the details.",
       },
       {
         title: "Condos need a letter, and the licence comes first",

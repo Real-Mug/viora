@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
+import { InlineLinks } from "@/components/ui/inline-links";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { PropertyCard } from "@/components/property/property-card";
 import { PageHero } from "@/components/marketing/hero";
@@ -162,7 +163,12 @@ export default async function LocationPage({ params }: Params) {
             {area.localNotes.map((note) => (
               <div key={note.title} className="border-t border-line pt-5">
                 <h3 className="text-[1.125rem] text-ink">{note.title}</h3>
-                <p className="mt-2.5 text-[0.9375rem] leading-relaxed text-ink-muted">{note.body}</p>
+                <p className="mt-2.5 text-[0.9375rem] leading-relaxed text-ink-muted">
+                  <InlineLinks
+                    text={note.body}
+                    linkClassName="text-evergreen-700 underline underline-offset-[3px] hover:text-evergreen-800"
+                  />
+                </p>
               </div>
             ))}
           </div>

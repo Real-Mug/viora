@@ -1117,6 +1117,208 @@ export const posts: Post[] = [
       },
     ],
   },
+
+  {
+    slug: "mid-term-rentals-kitchener-waterloo",
+    title: "Mid-Term Rentals in Kitchener-Waterloo (2026): Furnished Stays of a Month or More",
+    excerpt: "Co-op terms, hospital placements and contract work make Kitchener-Waterloo a strong market for furnished stays of a month or more. Here are the licences, tenancy and tax questions, platform rules and operating changes to know first.",
+    category: "canadian-rental-market",
+    publishedAt: "2026-12-05",
+    author: "Viora Hosting",
+    readingMinutes: 9,
+    relatedServices: ["short-term-rental-management", "airbnb-co-hosting", "revenue-management"],
+    relatedPosts: ["ontario-short-term-rental-rules", "airbnb-taxes-canada"],
+    seoTitle: "Mid-Term Rentals in Kitchener-Waterloo (2026)",
+    seoDescription: "Mid-term furnished rentals in Kitchener-Waterloo: Waterloo's 30-day licence split, Kitchener's rules, tenancy, GST/HST and Airbnb monthly stays.",
+    body: [
+      {
+        type: "paragraph",
+        text: "A mid-term rental is a furnished home let for a month or more, usually somewhere between one and six months. It sits between a nightly Airbnb and a standard year-long lease, and in Kitchener-Waterloo it is a market of its own. Co-op terms, hospital placements and contract work all run in months, and the region's short-term rules draw a hard line at 30 days.",
+      },
+      {
+        type: "paragraph",
+        text: "This guide covers who books mid-term stays in Kitchener-Waterloo, which rules apply on each side of the city line, how the tax and tenancy questions differ from nightly hosting, and what changes in day-to-day operations. We checked the rules against the City of Waterloo, the City of Kitchener, the Canada Revenue Agency and Airbnb's own pages in December 2026, and every source is listed at the end.",
+      },
+      {
+        type: "callout",
+        title: "Information, not legal advice",
+        text: "Rental rules change, and how they apply depends on your property and your agreement. Before you list, buy or sign anything, confirm the current rules with your city and, where the stakes are high, with a lawyer or accountant.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Who books a month or more in Kitchener-Waterloo",
+      },
+      {
+        type: "list",
+        items: [
+          "Co-op students and interns. The University of Waterloo's co-op terms start in January, May and September and run for about four months, which makes a four-month furnished stay the most natural booking length in the region. Wilfrid Laurier and Conestoga add their own calendars.",
+          "Travelling medical staff and visiting families. The Waterloo Regional Health Network's two main hospitals, WRHN @ Midtown (formerly Grand River Hospital) and WRHN @ Queen's Blvd. (formerly St. Mary's), are both in Kitchener. Placements, rotations and long treatments all create stays measured in weeks.",
+          "Contractors, researchers and relocating staff. The tech offices in Downtown Kitchener and Uptown Waterloo and the university research park bring people who need a furnished place while they finish a contract or look for somewhere permanent.",
+          "People between homes, such as owners waiting on a closing date or a renovation.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "What these guests have in common is that they arrive with a reason and an end date. That is what makes mid-term stays steadier than nightly bookings, and it is also why the length and purpose of the stay matter so much to the rules below.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The rules: Waterloo and Kitchener are different",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "City of Waterloo: two licences, split at 30 days",
+      },
+      {
+        type: "paragraph",
+        text: "The City of Waterloo licenses rentals on both sides of the 30-day line, so a mid-term rental is not licence-free there.",
+      },
+      {
+        type: "list",
+        items: [
+          "30 days or less is a short-term rental. It needs a short-term licence (Class B for houses, townhouses and secondary units, Class S for apartments), the owner must live in the unit, and the home can be rented for at most 275 days a year.",
+          "More than 30 days needs a long-term rental licence. The City says you need one 'if you rent out a unit for more than 30 days at a time'. Units in apartment buildings are exempt; the City defines those as buildings of three or more storeys with five or more units, a shared interior hallway and a shared ground-floor entrance. Houses, townhouses, duplexes and secondary or basement units all need the licence.",
+          "Class A is for units where the owner does not live, which covers most investment properties. A new Class A licence costs from $520 (one bedroom) to $675 (five bedrooms), and renewals cost less. Class B is for units where the owner lives. Larger homes run as lodging houses, with five or more bedrooms or a shared kitchen or bathroom, fall under Class C.",
+          "Applications need proof of ownership, photo ID for each owner, an insurance declaration, an electrical inspection by a licensed electrician, a gas or oil heating inspection or a declaration that there is none, a floor plan of every level and a parking plan. New Class B applications from 1 July 2026 also need a criminal record check.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "One detail catches owners out. Airbnb treats 28 nights or more as a monthly stay, but in Waterloo a booking of 28, 29 or 30 nights is still a short-term rental under the City's definition. If your Waterloo property only holds a long-term licence, set the minimum stay to 31 nights or more.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Kitchener: no short-term licence",
+      },
+      {
+        type: "paragraph",
+        text: "On 23 June 2025, Kitchener City Council decided not to create a licensing program for short-term rentals, and we found no newer decision as of December 2026. Kitchener therefore has no City short-term rental licence, owner-occupancy rule or night cap. That does not make it rule-free: zoning, the Ontario Fire Code, the City's property standards and noise by-laws, your condo documents and your insurance policy all still apply. Kitchener could revisit licensing, so confirm the position with the City before you commit to a strategy.",
+      },
+      {
+        type: "paragraph",
+        text: "Because the two cities share a border and a market, the address decides the strategy. A Waterloo investment property cannot be a nightly rental at all, so mid-term stays are often the best furnished option there. A Kitchener property can mix nightly and monthly bookings.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Is a mid-term guest a tenant?",
+      },
+      {
+        type: "paragraph",
+        text: "This is the question to settle before you take your first booking. Ontario's Residential Tenancies Act governs residential tenancies, and it exempts some kinds of accommodation, including accommodation for the travelling or vacationing public and accommodation occupied for a seasonal or temporary period in places such as a vacation home. Whether a furnished stay of several months in an ordinary house falls inside an exemption depends on the facts, and the Landlord and Tenant Board looks at the real arrangement rather than the label on the agreement.",
+      },
+      {
+        type: "paragraph",
+        text: "If a guest is found to be a tenant, the Act's rules on notice, rent and ending a tenancy apply, and you cannot simply require them to leave on the end date. Keep a written record of the purpose and length of each stay, and have a lawyer draft or review the agreement you use for direct bookings.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Tax: what changes at one month",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "GST/HST",
+      },
+      {
+        type: "paragraph",
+        text: "Under the CRA's GST/HST rules, renting a residential unit to the same individual for continuous occupancy of one month or more is generally exempt. Stays of less than one month at more than $20 a day are taxable when supplied by a GST/HST registrant, which is why nightly bookings attract HST and a true monthly stay does not. Moving a property between nightly and monthly use can have GST/HST consequences of its own, so talk to an accountant before you change strategy.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Income tax and the 90-day rule",
+      },
+      {
+        type: "paragraph",
+        text: "For income tax, the CRA denies deductions for the expenses of a non-compliant short-term rental, and for this rule a short-term rental is anything rented for less than 90 consecutive days. Most mid-term stays are shorter than that, so they count. In Waterloo, renting for more than 30 days without the long-term licence could therefore cost you a share of your mortgage interest, insurance and other deductions, as well as any City penalty. Our [guide to Airbnb taxes in Canada](/blog/airbnb-taxes-canada) explains the rule in more detail.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Booking platforms",
+      },
+      {
+        type: "paragraph",
+        text: "Airbnb handles stays of 28 nights or more differently from nightly bookings:",
+      },
+      {
+        type: "list",
+        items: [
+          "Payment: the guest pays a first-month payment, then the rest in monthly instalments, each charged 10 days before its payment period. Airbnb holds the first-month payment until 24 hours after check-in.",
+          "Cancellation: a separate long-term cancellation policy applies automatically. Under the Firm option, a guest gets a full refund if they cancel at least 30 days before check-in; after that, you are paid for the nights spent plus 30 more nights. A Strict option is also available.",
+          "Changes: the long-term policy generally requires 30 days' notice of changes to a reservation.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Many mid-term guests never use a platform. University off-campus housing listings, employers arranging relocations and direct enquiries from returning guests are all common in this market. Booking directly saves the platform fee, but it also means your own agreement, deposit and screening have to do the work the platform would otherwise do.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How operations change",
+      },
+      {
+        type: "list",
+        items: [
+          "Pricing: monthly rates are lower per night than nightly rates, and the trade is far fewer vacant nights, turnovers and cleaning fees. Price by the month with the co-op calendar in mind: demand peaks in the weeks before January, May and September.",
+          "What is included: mid-term guests expect utilities, fast internet, a proper workspace, in-unit laundry and a fully equipped kitchen to be part of the price.",
+          "Cleaning and inspections: there is no turnover clean between nights, so schedule a mid-stay clean and a walk-through, which also lets you spot maintenance issues early.",
+          "Wear: a household living in the home for months uses it more like a resident than a visitor. Plan for heavier wear on mattresses, appliances and soft furnishings.",
+          "Insurance: tell your insurer exactly how the home is used. Cover written for an owner-occupied home or a nightly rental may not fit furnished stays of several months.",
+          "Parking: the City of Waterloo asks for a parking plan with each licence application, so know how many cars the property can take.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Before you list a mid-term rental: a checklist",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Check which city the property is in. Waterloo and Kitchener have different rules.",
+          "In Waterloo, get the long-term rental licence for stays over 30 days, or the short-term licence if you live in the unit and want stays of 30 days or less.",
+          "Set your minimum stay to match your licence, for example 31 nights or more for a long-term-only Waterloo licence.",
+          "Read your condo declaration and rules, or your lease. They can prohibit rentals of any length below a set minimum.",
+          "Have a lawyer review the agreement you use for direct bookings.",
+          "Ask your accountant how GST/HST and the 90-day deduction rule apply to your mix of stays.",
+          "Confirm your insurance covers furnished stays of the length you plan.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "We manage homes in both Kitchener and Waterloo. Our [Kitchener](/locations/kitchener) and [Waterloo](/locations/waterloo) pages explain how we approach each market, and our [Ontario short-term rental rules](/blog/ontario-short-term-rental-rules) guide covers the nightly side. If you are deciding between nightly and monthly for your property, [tell us about it](/become-a-host) and we will walk through the numbers with you.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Sources (last checked December 2026)",
+      },
+      {
+        type: "list",
+        items: [
+          "City of Waterloo, Get a long-term rental licence: https://www.waterloo.ca/building-and-renovating/residential-rental-licences/get-a-long-term-rental-licence/",
+          "City of Waterloo, Get a short-term rental licence: https://www.waterloo.ca/building-and-renovating/residential-rental-licences/get-a-short-term-rental-licence/",
+          "City of Waterloo, Rental Housing Licensing Bylaw: https://www.waterloo.ca/bylaws-and-enforcement/bylaw-directory/rental-housing-licensing-bylaw/",
+          "City of Kitchener (EngageWR), Council decides against licensing short-term rentals: https://www.engagewr.ca/shorttermrentals/council-decides-against-licensing-short-term-rentals",
+          "Government of Ontario, Residential Tenancies Act, 2006: https://www.ontario.ca/laws/statute/06r17",
+          "Canada Revenue Agency, GST/HST Memorandum 19.2.2, Residential Real Property - Rentals: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/19-2-2/residential-real-property-rentals.html",
+          "Canada Revenue Agency, Changes to rules for eligible deductions from short-term rental income: https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+          "Airbnb, Pay for a monthly stay: https://www.airbnb.com/help/article/245",
+          "Airbnb, Cancellation policies for your home: https://www.airbnb.ca/help/article/3735",
+          "Waterloo Regional Health Network, Our new name, our shared future: https://www.wrhn.ca/news-stories/our-new-name-our-shared-future",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
