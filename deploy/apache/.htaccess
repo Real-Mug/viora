@@ -23,6 +23,8 @@
 
     # Content Security Policy.
     # The 'unsafe-inline' script source is required by Next.js hydration data.
+    # Each page also carries a <meta> CSP that pins its inline scripts to
+    # build-time hashes (scripts/csp-hashes.mjs), so in practice only those run.
     # Adjust connect-src / script-src when adding analytics or a form endpoint:
     #   Google Analytics -> https://www.googletagmanager.com https://*.google-analytics.com
     #   Formspree        -> https://formspree.io

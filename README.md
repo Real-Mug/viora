@@ -329,7 +329,9 @@ respected globally.
 Input validated with Zod on the client and again server-side wherever it lands;
 honeypot, timing and throttle checks on public forms; per-IP rate limiting in the
 Node handler; CSP and security headers in `vercel.json` (and
-`deploy/apache/.htaccess` on Apache); no secrets in
+`deploy/apache/.htaccess` on Apache), plus a per-page `<meta>` CSP that pins
+every inline script to its build-time hash (`scripts/csp-hashes.mjs`, run as
+`postbuild` and checked by the site audit); no secrets in
 `NEXT_PUBLIC_*`; no raw HTML rendered from content; external links carry
 `rel="noopener noreferrer"`; exact property addresses are never published.
 

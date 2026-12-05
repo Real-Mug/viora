@@ -4,7 +4,7 @@ import Script from "next/script";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
-import { env } from "@/lib/config/env";
+import { env, withBasePath } from "@/lib/config/env";
 import { hasConsent, trackPageView } from "@/lib/analytics";
 
 /**
@@ -44,21 +44,13 @@ export function Analytics() {
         src={`https://www.googletagmanager.com/gtag/js?id=${env.gaMeasurementId}`}
         strategy="afterInteractive"
       />
-      <Script id="ga-init" strategy="afterInteractive">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          window.gtag = gtag;
-          gtag('consent', 'default', {
-            ad_storage: 'denied',
-            ad_user_data: 'denied',
-            ad_personalization: 'denied',
-            analytics_storage: 'granted'
-          });
-          gtag('js', new Date());
-          gtag('config', '${env.gaMeasurementId}', { anonymize_ip: true, send_page_view: true });
-        `}
-      </Script>
+      {/* A file, not an inline script: the page CSP only allows build-time hashes. */}
+      <Script
+        id="ga-init"
+        src={withBasePath("/ga-init.js")}
+        data-measurement-id={env.gaMeasurementId}
+        strategy="afterInteractive"
+      />
     </>
   );
 }

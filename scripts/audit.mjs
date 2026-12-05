@@ -4,11 +4,12 @@
  * Checks the invariants that are easy to break silently as content is added:
  * duplicate titles or meta descriptions, missing or wrong canonicals, heading
  * structure, invalid JSON-LD, internal links that 404, images without alt text,
- * and pages that nothing links to.
+ * pages that nothing links to, and inline scripts the page's CSP would block.
  *
  * Run after `next build`:  node scripts/audit.mjs
  * Exits non-zero if any error-level check fails, so it can gate a deploy.
  */
+import { createHash } from "node:crypto";
 import { readdir, readFile, stat } from "node:fs/promises";
 import { join, relative, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -96,6 +97,19 @@ async function main() {
     if (NOT_A_PAGE.test(page)) continue;
     const html = await readFile(file, "utf8");
     const is404 = NOT_FOUND_PAGES.has(page);
+
+    // Every executable inline script must be pinned by the page's CSP meta
+    // (scripts/csp-hashes.mjs, run as postbuild), or the browser blocks it.
+    const cspMeta = html.match(/<meta http-equiv="Content-Security-Policy" content="([^"]*)"/);
+    for (const [, attrs, body] of html.matchAll(/<script(?![^>]*\bsrc=)([^>]*)>([\s\S]*?)<\/script>/g)) {
+      if (/type="application\/(ld\+)?json"/.test(attrs)) continue;
+      if (!cspMeta) {
+        error(page, "inline scripts but no CSP meta (did postbuild run?)");
+        break;
+      }
+      const hash = `'sha256-${createHash("sha256").update(body, "utf8").digest("base64")}'`;
+      if (!cspMeta[1].includes(hash)) error(page, `inline script not in CSP meta: ${body.slice(0, 40)}`);
+    }
     allPages.add(page);
 
     /* --- Title ---------------------------------------------------------- */

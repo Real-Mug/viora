@@ -14,6 +14,7 @@
     "verify": "npm run typecheck && npm run lint && npm run build && npm run audit:site",
     "placeholders": "node scripts/generate-placeholders.mjs && node scripts/generate-raster.mjs",
     "prebuild": "node scripts/generate-image-variants.mjs",
+    "postbuild": "node scripts/csp-hashes.mjs",
     "predev": "node scripts/generate-image-variants.mjs",
     "images": "node scripts/generate-image-variants.mjs",
     "indexnow": "node scripts/indexnow.mjs"

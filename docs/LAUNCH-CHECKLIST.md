@@ -107,7 +107,9 @@ In `src/lib/config/site.ts`:
       removed while GA4 is off): `script-src https://www.googletagmanager.com`;
       `img-src https://www.google-analytics.com https://www.googletagmanager.com`;
       `connect-src https://*.google-analytics.com https://*.analytics.google.com
-      https://www.googletagmanager.com`. Then confirm the cookie
+      https://www.googletagmanager.com`. (The per-page script hashes add
+      the gtag host themselves when the ID is set, and the GA bootstrap is
+      `public/ga-init.js`, so no inline-script change is needed.) Then confirm the cookie
       banner appears, that declining loads no script, and that accepting does
 - [ ] Mark the conversions you care about in GA4: `lead_form_submitted`,
       `contact_submitted`, `book_direct_click`, `airbnb_click`
