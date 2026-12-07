@@ -56,7 +56,7 @@ export function PropertyGallery({ images, propertyName }: { images: PropertyImag
             // and never on phones.
             fetchPriority="high"
             sizes="(min-width: 1280px) 620px, 50vw"
-            className="col-span-2 row-span-2 aspect-[4/3] rounded-l-[var(--radius-panel)]"
+            className="col-span-2 row-span-2 aspect-[4/3] rounded-l-(--radius-panel)"
           />
         ) : null}
         {secondary.map((image, index) => (
@@ -68,8 +68,8 @@ export function PropertyGallery({ images, propertyName }: { images: PropertyImag
             sizes="(min-width: 1280px) 310px, 25vw"
             className={cn(
               "aspect-[4/3]",
-              index === 1 && "rounded-tr-[var(--radius-panel)]",
-              index === 3 && "rounded-br-[var(--radius-panel)]",
+              index === 1 && "rounded-tr-(--radius-panel)",
+              index === 3 && "rounded-br-(--radius-panel)",
             )}
             more={index === 3 && images.length > 5 ? images.length - 5 : undefined}
           />
@@ -87,7 +87,7 @@ export function PropertyGallery({ images, propertyName }: { images: PropertyImag
             priority={index === 0}
             fetchPriority={index === 0 ? "high" : undefined}
             sizes="88vw"
-            className="aspect-[4/3] w-[88vw] shrink-0 rounded-[var(--radius-card)]"
+            className="aspect-[4/3] w-[88vw] shrink-0 rounded-(--radius-card)"
           />
         ))}
       </div>

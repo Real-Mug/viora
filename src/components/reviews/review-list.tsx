@@ -37,7 +37,7 @@ export function Stars({ rating, className }: { rating: number; className?: strin
 
 export function ReviewCard({ review, showProperty = true }: { review: Review; showProperty?: boolean }) {
   return (
-    <article className="flex h-full flex-col rounded-[var(--radius-card)] border border-line bg-surface-raised p-6 shadow-subtle">
+    <article className="flex h-full flex-col rounded-(--radius-card) border border-line bg-surface-raised p-6 shadow-subtle">
       <div className="flex items-start justify-between gap-4">
         <Stars rating={review.rating} />
         <Badge tone="neutral">{REVIEW_SOURCE_LABELS[review.source]}</Badge>
@@ -157,7 +157,7 @@ export function NoReviewsYet({
   return (
     <div
       className={cn(
-        "rounded-[var(--radius-panel)] border border-dashed border-line-strong bg-linen-200/50 p-8 text-center sm:p-10",
+        "rounded-(--radius-panel) border border-dashed border-line-strong bg-linen-200/50 p-8 text-center sm:p-10",
         className,
       )}
     >

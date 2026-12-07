@@ -42,14 +42,14 @@ export function PropertyReviewBlock({
       <Reveal>
         <div
           className={cn(
-            "flex flex-col gap-5 rounded-[var(--radius-panel)] border border-line bg-surface-raised p-5",
+            "flex flex-col gap-5 rounded-(--radius-panel) border border-line bg-surface-raised p-5",
             "sm:flex-row sm:items-center sm:gap-6 sm:p-6",
           )}
         >
           {cover ? (
             <Link
               href={`/properties/${property.slug}`}
-              className="group relative block aspect-[4/3] w-full shrink-0 overflow-hidden rounded-[var(--radius-card)] bg-linen-300 sm:aspect-[3/2] sm:w-44"
+              className="group relative block aspect-[4/3] w-full shrink-0 overflow-hidden rounded-(--radius-card) bg-linen-300 sm:aspect-[3/2] sm:w-44"
             >
               <Image
                 src={cover.src}
@@ -112,7 +112,7 @@ export function PropertyReviewBlock({
         </Reveal>
       ) : (
         <Reveal delay={80}>
-          <p className="mt-5 rounded-[var(--radius-card)] border border-dashed border-line-strong bg-linen-200/50 px-5 py-4 text-sm leading-relaxed text-ink-muted">
+          <p className="mt-5 rounded-(--radius-card) border border-dashed border-line-strong bg-linen-200/50 px-5 py-4 text-sm leading-relaxed text-ink-muted">
             The written reviews for this property live on its Airbnb listing, and we have not
             republished them here yet. The rating above is Airbnb&rsquo;s own figure for the
             listing.{" "}

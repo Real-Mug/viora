@@ -73,7 +73,7 @@ export function BookingPanel({ property }: { property: Property }) {
   const enquiryHref = `/contact/?${enquiryParams.toString()}`;
 
   return (
-    <div className="rounded-[var(--radius-panel)] border border-line bg-surface-raised p-5 shadow-card sm:p-6">
+    <div className="rounded-(--radius-panel) border border-line bg-surface-raised p-5 shadow-card sm:p-6">
       <div className="flex items-baseline justify-between gap-3">
         <div>
           {rate ? (

@@ -196,7 +196,7 @@ export default async function PropertyPage({ params }: Params) {
                   <h2 id="property-video" className="text-display-sm text-ink">
                     Video tour
                   </h2>
-                  <div className="mt-5 overflow-hidden rounded-[var(--radius-panel)] border border-line">
+                  <div className="mt-5 overflow-hidden rounded-(--radius-panel) border border-line">
                     {property.videos.map((video) =>
                       video.provider === "file" ? (
                         <video
@@ -385,7 +385,7 @@ export default async function PropertyPage({ params }: Params) {
                   {propertyReviews.length ? (
                     <ReviewList reviews={propertyReviews} showProperty={false} columns={2} />
                   ) : property.externalRating ? (
-                    <p className="rounded-[var(--radius-card)] border border-dashed border-line-strong bg-linen-200/50 px-5 py-4 text-sm leading-relaxed text-ink-muted">
+                    <p className="rounded-(--radius-card) border border-dashed border-line-strong bg-linen-200/50 px-5 py-4 text-sm leading-relaxed text-ink-muted">
                       The written reviews for this home are on its{" "}
                       <a
                         href={property.externalRating.url}
@@ -401,7 +401,7 @@ export default async function PropertyPage({ params }: Params) {
                   ) : property.airbnbUrl ? (
                     // A new listing: same quiet note as its siblings, not the
                     // site-wide empty state with its owner sign-up button.
-                    <p className="rounded-[var(--radius-card)] border border-dashed border-line-strong bg-linen-200/50 px-5 py-4 text-sm leading-relaxed text-ink-muted">
+                    <p className="rounded-(--radius-card) border border-dashed border-line-strong bg-linen-200/50 px-5 py-4 text-sm leading-relaxed text-ink-muted">
                       This is a new listing with no reviews yet. Once guests start reviewing it,
                       the reviews will appear on its{" "}
                       <a
@@ -428,7 +428,7 @@ export default async function PropertyPage({ params }: Params) {
             >
               <BookingPanel property={property} />
 
-              <div className="mt-5 rounded-[var(--radius-card)] border border-line bg-linen-200/60 p-5">
+              <div className="mt-5 rounded-(--radius-card) border border-line bg-linen-200/60 p-5">
                 <p className="text-sm font-medium text-ink">Managed by Viora Hosting</p>
                 <p className="mt-2 text-[0.8125rem] leading-relaxed text-ink-muted">
                   This property is operated by our team: guest support, cleaning, maintenance and

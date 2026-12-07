@@ -409,7 +409,7 @@ export function HostingWalkthrough({
                   onMouseEnter={() => select(index)}
                   aria-current={index === active ? "step" : undefined}
                   data-state={index === active ? "active" : index < active ? "done" : "idle"}
-                  className="walk-step group flex w-full gap-4 rounded-[var(--radius-card)] p-4 text-left"
+                  className="walk-step group flex w-full gap-4 rounded-(--radius-card) p-4 text-left"
                 >
                   <span className="walk-step-num shrink-0">{step.number}</span>
                   <span className="min-w-0">

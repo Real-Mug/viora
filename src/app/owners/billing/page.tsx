@@ -87,7 +87,7 @@ export default function OwnerBillingPage() {
             </div>
 
             <div className="grid content-start gap-5">
-              <div className="rounded-[var(--radius-panel)] border border-line bg-surface-raised p-6">
+              <div className="rounded-(--radius-panel) border border-line bg-surface-raised p-6">
                 <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-ink">
                   Your billing
                 </h2>

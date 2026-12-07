@@ -74,7 +74,7 @@ export default function ServicesPage() {
           />
 
           <div className="mt-10 grid gap-6 lg:grid-cols-2">
-            <div className="rounded-[var(--radius-panel)] border border-line bg-surface-raised p-7 shadow-subtle">
+            <div className="rounded-(--radius-panel) border border-line bg-surface-raised p-7 shadow-subtle">
               <h3 className="text-display-sm text-ink">Co-hosting</h3>
               <p className="mt-3 leading-relaxed text-ink-muted">
                 A support arrangement. You stay the host of record, the listing stays in your
@@ -95,7 +95,7 @@ export default function ServicesPage() {
               </div>
             </div>
 
-            <div className="rounded-[var(--radius-panel)] border border-line bg-surface-raised p-7 shadow-subtle">
+            <div className="rounded-(--radius-panel) border border-line bg-surface-raised p-7 shadow-subtle">
               <h3 className="text-display-sm text-ink">Full management</h3>
               <p className="mt-3 leading-relaxed text-ink-muted">
                 A delegation. We run the operation end to end - calendar, guests, suppliers, standards

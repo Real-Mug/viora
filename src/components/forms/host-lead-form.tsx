@@ -169,7 +169,7 @@ export function HostLeadForm({ sourcePath = "/become-a-host" }: { sourcePath?: s
 
   if (status === "sent") {
     return (
-      <div className="rounded-[var(--radius-panel)] border border-evergreen-200 bg-evergreen-50 p-8 text-center sm:p-10">
+      <div className="rounded-(--radius-panel) border border-evergreen-200 bg-evergreen-50 p-8 text-center sm:p-10">
         <span className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-evergreen-800 text-linen-50">
           <IconCheck className="h-6 w-6" />
         </span>
@@ -421,7 +421,7 @@ export function HostLeadForm({ sourcePath = "/become-a-host" }: { sourcePath?: s
         <p className="text-sm text-ink-subtle">No obligation. No cost for the assessment.</p>
       </div>
 
-      <div className="flex gap-3 rounded-[var(--radius-card)] border border-line bg-linen-200/60 p-4 text-[0.8125rem] leading-relaxed text-ink-muted">
+      <div className="flex gap-3 rounded-(--radius-card) border border-line bg-linen-200/60 p-4 text-[0.8125rem] leading-relaxed text-ink-muted">
         <IconShield className="mt-0.5 h-4 w-4 shrink-0 text-brass-600" />
         <p>
           Your details are used to assess your property and respond to you. They are never published

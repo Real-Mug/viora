@@ -95,7 +95,7 @@ export function TrustSection({
             <Reveal
               as="li"
               variant="scale"
-              className="relative min-h-72 overflow-hidden rounded-[var(--radius-panel)] sm:col-span-2 lg:col-span-1 lg:row-span-3"
+              className="relative min-h-72 overflow-hidden rounded-(--radius-panel) sm:col-span-2 lg:col-span-1 lg:row-span-3"
             >
               <Img src={image.src} alt={image.alt} fill sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" />
               <span aria-hidden="true" className="scrim-bottom absolute inset-0" />
@@ -115,7 +115,7 @@ export function TrustSection({
               className="h-full"
             >
               {/* Inner element: Reveal owns the outer transform, the tile owns the hover lift. */}
-              <div className="bento-tile h-full rounded-[var(--radius-card)] border border-line bg-surface-raised p-6 shadow-subtle">
+              <div className="bento-tile h-full rounded-(--radius-card) border border-line bg-surface-raised p-6 shadow-subtle">
                 <span className="icon-tile inline-flex h-11 w-11 items-center justify-center rounded-xl text-brass-200">
                   <pillar.icon className="h-5 w-5" />
                 </span>
@@ -140,7 +140,7 @@ export function ServiceCard({ service, className }: { service: Service; classNam
   return (
     <article
       className={cn(
-        "group relative flex flex-col rounded-[var(--radius-card)] border border-line bg-surface-raised p-6 sm:p-7",
+        "group relative flex flex-col rounded-(--radius-card) border border-line bg-surface-raised p-6 sm:p-7",
         "lift shadow-subtle hover:border-line-strong hover:shadow-card",
         className,
       )}

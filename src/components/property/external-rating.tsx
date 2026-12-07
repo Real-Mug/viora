@@ -83,7 +83,7 @@ export function ExternalRatingPanel({
   return (
     <section
       className={cn(
-        "overflow-hidden rounded-[var(--radius-panel)] border border-line bg-surface-raised",
+        "overflow-hidden rounded-(--radius-panel) border border-line bg-surface-raised",
         className,
       )}
       aria-labelledby="platform-rating-heading"

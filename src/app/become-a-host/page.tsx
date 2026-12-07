@@ -71,7 +71,7 @@ export default function BecomeAHostPage() {
             </div>
 
             <div className="lg:sticky lg:top-[calc(var(--header-height)+1.5rem)] lg:self-start">
-              <div className="rounded-[var(--radius-panel)] border border-line bg-surface-raised p-6 shadow-subtle sm:p-7">
+              <div className="rounded-(--radius-panel) border border-line bg-surface-raised p-6 shadow-subtle sm:p-7">
                 <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-brass-700">
                   What happens next
                 </h2>
@@ -85,7 +85,7 @@ export default function BecomeAHostPage() {
                 </ol>
               </div>
 
-              <div className="mt-6 rounded-[var(--radius-panel)] border border-line bg-linen-200/60 p-6">
+              <div className="mt-6 rounded-(--radius-panel) border border-line bg-linen-200/60 p-6">
                 <div className="flex items-center gap-2.5">
                   <IconShield className="h-5 w-5 text-brass-600" />
                   <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-ink">
@@ -111,7 +111,7 @@ export default function BecomeAHostPage() {
               </div>
 
               {areas.length > 0 ? (
-                <div className="mt-6 rounded-[var(--radius-panel)] border border-line bg-surface-raised p-6">
+                <div className="mt-6 rounded-(--radius-panel) border border-line bg-surface-raised p-6">
                   <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-ink">
                     Local guides
                   </h2>
@@ -165,7 +165,7 @@ export default function BecomeAHostPage() {
             ].map((item) => (
               <div
                 key={item.title}
-                className="rounded-[var(--radius-card)] border border-line bg-surface-raised p-6 shadow-subtle"
+                className="rounded-(--radius-card) border border-line bg-surface-raised p-6 shadow-subtle"
               >
                 <h3 className="text-[1.125rem] text-ink">{item.title}</h3>
                 <p className="mt-3 text-[0.9375rem] leading-relaxed text-ink-muted">{item.body}</p>

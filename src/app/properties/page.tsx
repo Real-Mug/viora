@@ -71,7 +71,7 @@ export default async function PropertiesPage() {
 
       {hasPlaceholders ? (
         <Container className="pt-8">
-          <div className="flex flex-col gap-3 rounded-[var(--radius-card)] border border-brass-200 bg-brass-50 p-5 sm:flex-row sm:items-center">
+          <div className="flex flex-col gap-3 rounded-(--radius-card) border border-brass-200 bg-brass-50 p-5 sm:flex-row sm:items-center">
             <SampleBadge />
             <p className="text-sm leading-relaxed text-brass-900">
               The listings below are samples, used while the site is being prepared for launch. They
@@ -87,7 +87,7 @@ export default async function PropertiesPage() {
           {all.items.length > 0 ? (
             <PropertyExplorer allProperties={all.items} facets={facets} />
           ) : (
-            <div className="rounded-[var(--radius-panel)] border border-dashed border-line-strong bg-linen-200/50 p-10 text-center sm:p-14">
+            <div className="rounded-(--radius-panel) border border-dashed border-line-strong bg-linen-200/50 p-10 text-center sm:p-14">
               <h2 className="text-display-sm text-ink">Our portfolio is not published yet</h2>
               <p className="mx-auto mt-4 max-w-xl leading-relaxed text-ink-muted">
                 We would rather show you nothing than show you properties we do not manage. As

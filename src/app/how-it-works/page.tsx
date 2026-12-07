@@ -159,7 +159,7 @@ export default function HowItWorksPage() {
               </div>
             </div>
 
-            <div className="rounded-[var(--radius-panel)] border border-line bg-surface-raised p-7 shadow-subtle">
+            <div className="rounded-(--radius-panel) border border-line bg-surface-raised p-7 shadow-subtle">
               <h3 className="text-display-sm text-ink">What stays yours</h3>
               <ul className="mt-5 grid gap-3">
                 {[

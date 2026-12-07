@@ -89,7 +89,7 @@ export default function LocationsPage() {
                       <li key={area.slug}>
                         <Link
                           href={`/locations/${area.slug}`}
-                          className="group flex h-full flex-col rounded-[var(--radius-card)] border border-line bg-surface-raised p-6 shadow-subtle transition-colors hover:border-line-strong"
+                          className="group flex h-full flex-col rounded-(--radius-card) border border-line bg-surface-raised p-6 shadow-subtle transition-colors hover:border-line-strong"
                         >
                           <h3 className="flex items-center gap-2 text-[1.25rem] text-ink transition-colors group-hover:text-evergreen-800">
                             <IconMapPin className="h-5 w-5 text-brass-600" />
@@ -114,7 +114,7 @@ export default function LocationsPage() {
               ))}
             </div>
           ) : (
-            <div className="rounded-[var(--radius-panel)] border border-dashed border-line-strong bg-linen-200/50 p-10 text-center">
+            <div className="rounded-(--radius-panel) border border-dashed border-line-strong bg-linen-200/50 p-10 text-center">
               <h2 className="text-display-sm text-ink">Service areas are being confirmed</h2>
               <p className="mx-auto mt-3 max-w-xl leading-relaxed text-ink-muted">
                 Rather than list markets we cannot properly support, this page stays empty until the
@@ -123,7 +123,7 @@ export default function LocationsPage() {
             </div>
           )}
 
-          <div className="mt-14 rounded-[var(--radius-panel)] border border-line bg-linen-200/60 p-6 sm:p-8">
+          <div className="mt-14 rounded-(--radius-panel) border border-line bg-linen-200/60 p-6 sm:p-8">
             <h2 className="text-display-sm text-ink">Your city not listed?</h2>
             <p className="mt-3 max-w-2xl leading-relaxed text-ink-muted">
               We still cover it. Viora Hosting works with owners in every province and territory -

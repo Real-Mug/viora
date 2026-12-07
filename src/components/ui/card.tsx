@@ -21,7 +21,7 @@ export function Card({
   return (
     <Tag
       className={cn(
-        "relative overflow-hidden rounded-[var(--radius-card)] border border-line bg-surface-raised",
+        "relative overflow-hidden rounded-(--radius-card) border border-line bg-surface-raised",
         interactive && "lift hover:border-line-strong hover:shadow-card",
         !interactive && "shadow-subtle",
         className,
@@ -55,7 +55,7 @@ export function Panel({
   } as const;
 
   return (
-    <div className={cn("rounded-[var(--radius-panel)] border p-6 sm:p-8", tones[tone], className)}>
+    <div className={cn("rounded-(--radius-panel) border p-6 sm:p-8", tones[tone], className)}>
       {children}
     </div>
   );
@@ -82,7 +82,7 @@ export function Note({
   } as const;
 
   return (
-    <div className={cn("flex gap-3 rounded-[var(--radius-card)] border p-4 text-sm", tones[tone], className)}>
+    <div className={cn("flex gap-3 rounded-(--radius-card) border p-4 text-sm", tones[tone], className)}>
       {icon ? <span className="mt-0.5 shrink-0">{icon}</span> : null}
       <div className="space-y-1">
         {title ? <p className="font-semibold text-ink">{title}</p> : null}

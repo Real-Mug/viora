@@ -91,7 +91,7 @@ export function Header() {
       )}
     >
       <div className="container-page">
-        <div className="flex h-[var(--header-height)] items-center justify-between gap-4">
+        <div className="flex h-(--header-height) items-center justify-between gap-4">
           <Logo />
 
           <nav aria-label="Main" className="hidden min-w-0 xl:block">
@@ -264,7 +264,7 @@ function DesktopDropdown({ item, pathname }: { item: NavLink; pathname: string }
         hidden={!open}
         className={cn(
           "absolute left-1/2 top-[calc(100%+0.5rem)] w-[26rem] -translate-x-1/2",
-          "rounded-[var(--radius-panel)] border border-line bg-surface-raised p-2 shadow-lifted",
+          "rounded-(--radius-panel) border border-line bg-surface-raised p-2 shadow-lifted",
           open && "menu-in",
         )}
       >
@@ -389,7 +389,7 @@ function MobileNav({
           open ? "translate-x-0" : "translate-x-full",
         )}
       >
-        <div className="flex h-[var(--header-height)] items-center justify-between border-b border-line px-4">
+        <div className="flex h-(--header-height) items-center justify-between border-b border-line px-4">
           <Logo />
           <button
             ref={closeRef}

@@ -129,7 +129,7 @@ export default async function CategoryPage({ params }: Params) {
           <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {items.map((post) => (
               <li key={post.slug}>
-                <article className="group relative flex h-full flex-col rounded-[var(--radius-card)] border border-line bg-surface-raised p-6 shadow-subtle transition-colors hover:border-line-strong">
+                <article className="group relative flex h-full flex-col rounded-(--radius-card) border border-line bg-surface-raised p-6 shadow-subtle transition-colors hover:border-line-strong">
                   <div className="flex flex-wrap items-center gap-2.5">
                     <Badge>{POST_CATEGORY_LABELS[post.category]}</Badge>
                     <span className="text-xs text-ink-subtle">{post.readingMinutes} min</span>

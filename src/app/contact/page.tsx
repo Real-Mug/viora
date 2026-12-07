@@ -70,7 +70,7 @@ export default function ContactPage() {
             </div>
 
             <div className="grid content-start gap-6">
-              <div className="rounded-[var(--radius-panel)] border border-line bg-surface-raised p-6 shadow-subtle sm:p-7">
+              <div className="rounded-(--radius-panel) border border-line bg-surface-raised p-6 shadow-subtle sm:p-7">
                 <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-brass-700">
                   Reach us directly
                 </h2>
@@ -132,7 +132,7 @@ export default function ContactPage() {
                 </p>
               </div>
 
-              <div className="rounded-[var(--radius-panel)] border border-line bg-linen-200/60 p-6">
+              <div className="rounded-(--radius-panel) border border-line bg-linen-200/60 p-6">
                 <div className="flex items-center gap-2.5">
                   <IconShield className="h-5 w-5 text-brass-600" />
                   <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-ink">
@@ -152,7 +152,7 @@ export default function ContactPage() {
                 </p>
               </div>
 
-              <div className="rounded-[var(--radius-panel)] border border-line bg-surface-raised p-6">
+              <div className="rounded-(--radius-panel) border border-line bg-surface-raised p-6">
                 <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-ink">
                   Cleaners and trades
                 </h2>
@@ -163,7 +163,7 @@ export default function ContactPage() {
                 </p>
               </div>
 
-              <div className="rounded-[var(--radius-panel)] border border-line bg-surface-raised p-6">
+              <div className="rounded-(--radius-panel) border border-line bg-surface-raised p-6">
                 <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-ink">
                   Looking for something specific?
                 </h2>

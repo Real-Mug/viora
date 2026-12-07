@@ -74,7 +74,7 @@ export default function BlogPage() {
           ) : null}
 
           {featured ? (
-            <article className="group relative rounded-[var(--radius-panel)] border border-line bg-surface-raised p-7 shadow-subtle transition-colors hover:border-line-strong sm:p-10">
+            <article className="group relative rounded-(--radius-panel) border border-line bg-surface-raised p-7 shadow-subtle transition-colors hover:border-line-strong sm:p-10">
               <div className="flex flex-wrap items-center gap-3">
                 <Badge tone="brand">{POST_CATEGORY_LABELS[featured.category]}</Badge>
                 <span className="text-sm text-ink-subtle">{featured.readingMinutes} min read</span>
@@ -99,7 +99,7 @@ export default function BlogPage() {
             <ul className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
               {rest.map((post) => (
                 <li key={post.slug}>
-                  <article className="group relative flex h-full flex-col rounded-[var(--radius-card)] border border-line bg-surface-raised p-6 shadow-subtle transition-colors hover:border-line-strong">
+                  <article className="group relative flex h-full flex-col rounded-(--radius-card) border border-line bg-surface-raised p-6 shadow-subtle transition-colors hover:border-line-strong">
                     <div className="flex flex-wrap items-center gap-2.5">
                       <Badge>{POST_CATEGORY_LABELS[post.category]}</Badge>
                       <span className="text-xs text-ink-subtle">{post.readingMinutes} min</span>
@@ -125,7 +125,7 @@ export default function BlogPage() {
           ) : null}
 
           {posts.length === 0 ? (
-            <div className="rounded-[var(--radius-panel)] border border-dashed border-line-strong bg-linen-200/50 p-10 text-center">
+            <div className="rounded-(--radius-panel) border border-dashed border-line-strong bg-linen-200/50 p-10 text-center">
               <h2 className="text-display-sm text-ink">Guides are on the way</h2>
               <p className="mx-auto mt-3 max-w-xl text-ink-muted">
                 We would rather publish a handful of genuinely useful articles than a stream of

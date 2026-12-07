@@ -162,7 +162,7 @@ export function ContactForm({ sourcePath = "/contact" }: { sourcePath?: string }
 
   if (status === "sent") {
     return (
-      <div className="rounded-[var(--radius-panel)] border border-evergreen-200 bg-evergreen-50 p-8 text-center">
+      <div className="rounded-(--radius-panel) border border-evergreen-200 bg-evergreen-50 p-8 text-center">
         <span className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-evergreen-800 text-linen-50">
           <IconCheck className="h-6 w-6" />
         </span>

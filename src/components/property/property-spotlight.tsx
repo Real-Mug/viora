@@ -34,7 +34,7 @@ export function PropertySpotlight({ property }: { property: Property }) {
               {cover ? (
                 <Link
                   href={href}
-                  className="group relative block aspect-[4/3] overflow-hidden rounded-[var(--radius-panel)] bg-evergreen-800 sm:row-span-2 sm:aspect-auto sm:min-h-[22rem]"
+                  className="group relative block aspect-[4/3] overflow-hidden rounded-(--radius-panel) bg-evergreen-800 sm:row-span-2 sm:aspect-auto sm:min-h-[22rem]"
                 >
                   <Image
                     src={cover.src}
@@ -54,7 +54,7 @@ export function PropertySpotlight({ property }: { property: Property }) {
                   // decorative duplicates of the same destination.
                   tabIndex={-1}
                   aria-hidden="true"
-                  className="group relative hidden aspect-[4/3] overflow-hidden rounded-[var(--radius-panel)] bg-evergreen-800 sm:block"
+                  className="group relative hidden aspect-[4/3] overflow-hidden rounded-(--radius-panel) bg-evergreen-800 sm:block"
                 >
                   <Image
                     src={image.src}

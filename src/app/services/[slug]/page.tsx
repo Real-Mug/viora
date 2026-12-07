@@ -110,7 +110,7 @@ export default async function ServicePage({ params }: Params) {
             </div>
 
             <div>
-              <div className="rounded-[var(--radius-panel)] border border-line bg-surface-raised p-6 shadow-subtle sm:p-7">
+              <div className="rounded-(--radius-panel) border border-line bg-surface-raised p-6 shadow-subtle sm:p-7">
                 <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-brass-700">
                   Who this suits
                 </h2>

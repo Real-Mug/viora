@@ -160,7 +160,7 @@ export default function AboutPage() {
             </div>
 
             <div className="lg:pt-2">
-              <div className="overflow-hidden rounded-[var(--radius-panel)] border border-line">
+              <div className="overflow-hidden rounded-(--radius-panel) border border-line">
                 <Image
                   src="/images/editorial/waterloo-region-home.webp"
                   alt="A living area inside a Viora Hosting house in Waterloo, Ontario"
@@ -172,7 +172,7 @@ export default function AboutPage() {
               </div>
 
               {areas.length > 0 ? (
-                <div className="mt-6 rounded-[var(--radius-card)] border border-line bg-surface-raised p-5">
+                <div className="mt-6 rounded-(--radius-card) border border-line bg-surface-raised p-5">
                   <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-ink">
                     Where we work
                   </h2>

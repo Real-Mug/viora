@@ -38,7 +38,7 @@ export function PropertyCard({
   return (
     <article
       className={cn(
-        "group relative flex flex-col overflow-hidden rounded-[var(--radius-card)] border border-line bg-surface-raised",
+        "group relative flex flex-col overflow-hidden rounded-(--radius-card) border border-line bg-surface-raised",
         "lift shadow-subtle hover:border-line-strong hover:shadow-card",
         className,
       )}

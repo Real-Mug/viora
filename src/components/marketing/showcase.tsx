@@ -66,7 +66,7 @@ export function HeroRatingCard({ properties }: { properties: Property[] }) {
   const { average, reviewCount } = summarise(list);
 
   return (
-    <div className="glass-card float-y rounded-[var(--radius-panel)] p-5 text-linen-50">
+    <div className="glass-card float-y rounded-(--radius-panel) p-5 text-linen-50">
       <div className="flex items-center justify-between gap-6">
         <p className="eyebrow text-brass-200">Rated by our guests</p>
         <span className="flex items-center gap-1 text-sm font-medium">
@@ -182,7 +182,7 @@ export function PhotoStrip({ properties }: { properties: Property[] }) {
         key={`${hidden ? "b" : "a"}-${shot.src}`}
         aria-hidden={hidden || undefined}
         className={cn(
-          "photo-tile relative mx-2 h-56 shrink-0 overflow-hidden rounded-[var(--radius-card)] sm:h-72",
+          "photo-tile relative mx-2 h-56 shrink-0 overflow-hidden rounded-(--radius-card) sm:h-72",
           index % 3 === 1 ? "w-60 sm:w-80" : "w-72 sm:w-[26rem]",
         )}
       >
@@ -225,7 +225,7 @@ export function GuestRatings({ properties }: { properties: Property[] }) {
         const rating = property.externalRating;
         return (
           <Reveal key={property.id} delay={index * 90} className="h-full">
-            <article className="bento-tile flex h-full flex-col rounded-[var(--radius-panel)] border border-line bg-surface-raised p-6 shadow-card sm:p-8">
+            <article className="bento-tile flex h-full flex-col rounded-(--radius-panel) border border-line bg-surface-raised p-6 shadow-card sm:p-8">
               <div className="flex items-start justify-between gap-4">
                 <div className="min-w-0">
                   <p className="eyebrow text-brass-700">{property.location.city}</p>

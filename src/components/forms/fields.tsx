@@ -320,7 +320,7 @@ export function ErrorSummary({ errors }: { errors: Record<string, string[]> }) {
     <div
       role="alert"
       tabIndex={-1}
-      className="rounded-[var(--radius-card)] border border-danger/35 bg-danger/5 p-4"
+      className="rounded-(--radius-card) border border-danger/35 bg-danger/5 p-4"
     >
       <p className="text-sm font-semibold text-danger">
         There {entries.length === 1 ? "is 1 problem" : `are ${entries.length} problems`} with this form

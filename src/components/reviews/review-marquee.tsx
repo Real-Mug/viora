@@ -28,7 +28,7 @@ function MarqueeCard({ review }: { review: Review }) {
   return (
     <figure
       className={cn(
-        "mx-3 flex w-[19rem] shrink-0 flex-col rounded-[var(--radius-card)] border border-line bg-surface-raised p-5",
+        "mx-3 flex w-[19rem] shrink-0 flex-col rounded-(--radius-card) border border-line bg-surface-raised p-5",
         "shadow-subtle transition-all duration-300 hover:-translate-y-1 hover:border-line-strong hover:shadow-card",
         "sm:w-[22rem]",
       )}

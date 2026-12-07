@@ -246,7 +246,7 @@ export function PropertyExplorer({
             ) : null}
           </>
         ) : (
-          <div className="rounded-[var(--radius-panel)] border border-dashed border-line-strong bg-linen-200/50 p-10 text-center">
+          <div className="rounded-(--radius-panel) border border-dashed border-line-strong bg-linen-200/50 p-10 text-center">
             <h3 className="text-display-sm text-ink">No properties match those filters</h3>
             <p className="mx-auto mt-3 max-w-md text-ink-muted">
               Try widening the search, or get in touch and tell us what you are looking for. Our
