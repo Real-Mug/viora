@@ -1,7 +1,9 @@
+// @ts-check
 /**
  * Website chat assistant: POST /api/chat
  *
- * A Vercel Function (Node.js runtime) next to the static export. The browser sends the
+ * A Vercel Function (Node.js runtime) next to the static export, written as plain ES-module
+ * JavaScript so Vercel runs it as-is with no TypeScript compile step. The browser sends the
  * conversation so far; this streams back Claude's reply as plain text.
  *
  * - Facts come only from /chat-knowledge.txt, which scripts/chat-knowledge.mjs builds from
@@ -44,11 +46,15 @@ const Body = z.object({
 });
 
 // Created on first use, so a missing key returns a clean 503 instead of crashing the function.
-let client: Anthropic | null = null;
-const hits = new Map<string, number[]>();
-let knowledge: { text: string; at: number } | null = null;
+/** @type {Anthropic | null} */
+let client = null;
+/** @type {Map<string, number[]>} */
+const hits = new Map();
+/** @type {{ text: string, at: number } | null} */
+let knowledge = null;
 
-function limited(ip: string): boolean {
+/** @param {string} ip */
+function limited(ip) {
   const now = Date.now();
   const recent = (hits.get(ip) ?? []).filter((t) => now - t < RATE.windowMs);
   recent.push(now);
@@ -57,7 +63,8 @@ function limited(ip: string): boolean {
   return recent.length > RATE.max;
 }
 
-async function loadKnowledge(requestUrl: string): Promise<string> {
+/** @param {string} requestUrl @returns {Promise<string>} */
+async function loadKnowledge(requestUrl) {
   if (knowledge && Date.now() - knowledge.at < KNOWLEDGE_TTL_MS) return knowledge.text;
   const res = await fetch(new URL("/chat-knowledge.txt", requestUrl), { headers: { accept: "text/plain" } });
   if (!res.ok) throw new Error(`knowledge fetch failed: ${res.status}`);
@@ -66,10 +73,12 @@ async function loadKnowledge(requestUrl: string): Promise<string> {
   return text;
 }
 
-const json = (status: number, error: string) =>
+/** @param {number} status @param {string} error */
+const json = (status, error) =>
   new Response(JSON.stringify({ error }), { status, headers: { "content-type": "application/json", "cache-control": "no-store" } });
 
-export async function POST(request: Request): Promise<Response> {
+/** @param {Request} request @returns {Promise<Response>} */
+export async function POST(request) {
   // Same-origin only: the widget on viorahosting.com (or a preview of it) may call this.
   const origin = request.headers.get("origin");
   const host = request.headers.get("x-forwarded-host") ?? request.headers.get("host");
@@ -80,7 +89,7 @@ export async function POST(request: Request): Promise<Response> {
 
   const raw = await request.text();
   if (raw.length > 60_000) return json(413, "That conversation is too long. Please start a new chat.");
-  let parsed: z.infer<typeof Body>;
+  let parsed;
   try {
     parsed = Body.parse(JSON.parse(raw));
   } catch {
@@ -99,7 +108,7 @@ export async function POST(request: Request): Promise<Response> {
   client ??= new Anthropic(); // reads ANTHROPIC_API_KEY
   const api = client;
 
-  let kb: string;
+  let kb;
   try {
     kb = await loadKnowledge(request.url);
   } catch (e) {
@@ -108,9 +117,10 @@ export async function POST(request: Request): Promise<Response> {
   }
 
   const encoder = new TextEncoder();
-  const body = new ReadableStream<Uint8Array>({
+  const body = new ReadableStream({
     async start(controller) {
-      const write = (s: string) => controller.enqueue(encoder.encode(s));
+      /** @param {string} s */
+      const write = (s) => controller.enqueue(encoder.encode(s));
       try {
         const stream = api.beta.messages.stream({
           model: MODEL,
