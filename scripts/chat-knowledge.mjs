@@ -1,6 +1,6 @@
 /**
  * Builds out/chat-knowledge.txt: the plain-text content of every page, which the
- * website chat assistant (api/chat.ts) reads as its only source of facts.
+ * website chat assistant (api/chat.mts) reads as its only source of facts.
  *
  * Runs after `next build` (postbuild), from the static export, so the assistant
  * always knows exactly what the deployed site says - no second copy to keep in sync.

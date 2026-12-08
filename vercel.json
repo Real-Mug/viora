@@ -5,7 +5,7 @@
   "outputDirectory": "out",
   "trailingSlash": true,
   "functions": {
-    "api/chat.ts": { "maxDuration": 60 }
+    "api/chat.mts": { "maxDuration": 60 }
   },
   "redirects": [
     { "source": "/list-your-property", "destination": "/become-a-host/", "permanent": true },
