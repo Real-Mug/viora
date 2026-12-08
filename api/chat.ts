@@ -43,7 +43,8 @@ const Body = z.object({
     .max(60),
 });
 
-const client = new Anthropic(); // reads ANTHROPIC_API_KEY
+// Created on first use, so a missing key returns a clean 503 instead of crashing the function.
+let client: Anthropic | null = null;
 const hits = new Map<string, number[]>();
 let knowledge: { text: string; at: number } | null = null;
 
@@ -91,6 +92,13 @@ export async function POST(request: Request): Promise<Response> {
   while (history.length && history[0]?.role !== "user") history = history.slice(1);
   if (!history.length || history[history.length - 1]?.role !== "user") return json(400, "Bad request");
 
+  if (!process.env.ANTHROPIC_API_KEY) {
+    console.error("chat: ANTHROPIC_API_KEY is not set");
+    return json(503, "The assistant is unavailable right now. Please message us on WhatsApp.");
+  }
+  client ??= new Anthropic(); // reads ANTHROPIC_API_KEY
+  const api = client;
+
   let kb: string;
   try {
     kb = await loadKnowledge(request.url);
@@ -104,7 +112,7 @@ export async function POST(request: Request): Promise<Response> {
     async start(controller) {
       const write = (s: string) => controller.enqueue(encoder.encode(s));
       try {
-        const stream = client.beta.messages.stream({
+        const stream = api.beta.messages.stream({
           model: MODEL,
           max_tokens: 4096,
           // Chat answers are short and grounded in the knowledge; low effort keeps them fast.

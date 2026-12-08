@@ -90,7 +90,7 @@ export function ChatWidget() {
     const fail = (content: string) =>
       setMessages((prev) => [...prev.slice(0, -1), { role: "assistant", content, error: true }]);
     try {
-      const res = await fetch("/api/chat", {
+      const res = await fetch("/api/chat/", {
         method: "POST",
         headers: { "content-type": "application/json" },
         body: JSON.stringify({ messages: history.map(({ role, content }) => ({ role, content })) }),
