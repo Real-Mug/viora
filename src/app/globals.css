@@ -1978,3 +1978,41 @@
 @media (prefers-reduced-motion: reduce) {
   .whatsapp-float { transition: none; }
 }
+
+/* Chat assistant launcher: stacked just above the WhatsApp button, moving with it. */
+.chat-float {
+  right: max(1rem, env(safe-area-inset-right, 0px));
+  bottom: max(4.75rem, calc(env(safe-area-inset-bottom, 0px) + 4.25rem));
+  transition: bottom 200ms ease, transform 200ms ease;
+}
+@media (max-width: 1023.98px) {
+  html[data-action-bar="visible"] .chat-float {
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 9.25rem);
+  }
+}
+
+/* Chat panel: a full-height sheet on phones, a floating card from 640px up. */
+.chat-panel {
+  inset: 0;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+.chat-panel[hidden] { display: none; }
+@media (min-width: 640px) {
+  .chat-panel {
+    inset: auto max(1rem, env(safe-area-inset-right, 0px)) max(1rem, calc(env(safe-area-inset-bottom, 0px) + 0.5rem)) auto;
+    width: 24rem;
+    height: min(38rem, calc(100dvh - 2rem));
+    padding-bottom: 0;
+    border-radius: var(--radius-panel);
+  }
+}
+
+.chat-dot { animation: chat-dot 1s ease-in-out infinite; }
+@keyframes chat-dot {
+  0%, 80%, 100% { opacity: 0.25; transform: translateY(0); }
+  40% { opacity: 1; transform: translateY(-2px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .chat-float { transition: none; }
+  .chat-dot { animation: none; opacity: 0.6; }
+}

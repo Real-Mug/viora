@@ -4,6 +4,9 @@
   "buildCommand": "npm run build",
   "outputDirectory": "out",
   "trailingSlash": true,
+  "functions": {
+    "api/chat.ts": { "maxDuration": 60 }
+  },
   "redirects": [
     { "source": "/list-your-property", "destination": "/become-a-host/", "permanent": true },
     { "source": "/list-your-property/", "destination": "/become-a-host/", "permanent": true }
@@ -47,6 +50,14 @@
     {
       "source": "/\\.nojekyll",
       "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+    },
+    {
+      "source": "/chat-knowledge.txt",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }, { "key": "Cache-Control", "value": "public, max-age=300" }]
+    },
+    {
+      "source": "/api/(.*)",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }, { "key": "Cache-Control", "value": "no-store" }]
     }
   ]
 }

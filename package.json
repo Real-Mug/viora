@@ -14,12 +14,13 @@
     "verify": "npm run typecheck && npm run lint && npm run build && npm run audit:site",
     "placeholders": "node scripts/generate-placeholders.mjs && node scripts/generate-raster.mjs",
     "prebuild": "node scripts/generate-image-variants.mjs",
-    "postbuild": "node scripts/csp-hashes.mjs",
+    "postbuild": "node scripts/csp-hashes.mjs && node scripts/chat-knowledge.mjs",
     "predev": "node scripts/generate-image-variants.mjs",
     "images": "node scripts/generate-image-variants.mjs",
     "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0",
     "@vercel/analytics": "^2.0.1",
     "next": "^16.5.0",
     "react": "19.3.1",

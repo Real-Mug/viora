@@ -79,6 +79,11 @@ export default function PrivacyPolicyPage() {
           only if you have agreed to analytics cookies. See{" "}
           <Link href="/legal/cookie-policy">the cookie policy</Link>.
         </li>
+        <li>
+          If you use the website chat assistant: the questions you type into it. They are used only
+          to answer you, we do not keep chat transcripts, and the conversation is held in your
+          browser only until you close the tab. Please do not type personal details into the chat.
+        </li>
       </ul>
       <p>
         We do not collect payment card details through this website. No payment is processed here.
@@ -111,6 +116,11 @@ export default function PrivacyPolicyPage() {
         <li>
           Service providers who act on our behalf - for example cleaning and maintenance contractors
           who need access details, or the provider that delivers form submissions to our inbox
+        </li>
+        <li>
+          Anthropic, which provides the AI model behind the website chat assistant. It receives the
+          messages you type into the chat in order to generate replies, and processes them outside
+          Canada, including in the United States.
         </li>
         <li>Booking platforms, where a stay is arranged through one</li>
         <li>Professional advisers, where required</li>
