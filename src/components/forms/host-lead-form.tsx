@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 
+import { env } from "@/lib/config/env";
+
 import {
   CheckboxField,
   ErrorSummary,
@@ -192,7 +194,9 @@ export function HostLeadForm({ sourcePath = "/become-a-host" }: { sourcePath?: s
   }
 
   return (
-    <form onSubmit={onSubmit} noValidate className="grid gap-6">
+    // method/action matter only if the form is submitted before scripts load: it then
+    // posts to Formspree instead of putting the visitor's details in a GET URL.
+    <form onSubmit={onSubmit} method="post" action={env.formEndpoint} noValidate className="grid gap-6">
       <div ref={summaryRef} tabIndex={-1}>
         <ErrorSummary errors={errors} />
       </div>
