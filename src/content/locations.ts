@@ -30,7 +30,7 @@ export const serviceAreas: ServiceArea[] = [
     summary:
       "Co-hosting and short-term rental management across Kitchener, Waterloo and Cambridge - the market our own managed properties sit in.",
     intro: [
-      "Waterloo Region is where most of the homes we manage are: a townhome in Kitchener, a family house in Waterloo and a four-bedroom pool house in Clair Hills, all run by the team that would run yours. That is Airbnb property management for Kitchener-Waterloo as we actually do it, and everything below comes from operating here rather than from a market report.",
+      "Waterloo Region is where most of the homes we manage are: a townhome in Kitchener and a family house in Waterloo, both run by the team that would run yours. That is Airbnb property management for Kitchener-Waterloo as we actually do it, and everything below comes from operating here rather than from a market report.",
       "Demand is unusual for a mid-sized Ontario market because it is driven by institutions rather than tourism. The University of Waterloo's co-op calendar moves students in and out on four-month cycles, Wilfrid Laurier and Conestoga add their own terms, and the tech corridor around Uptown Waterloo brings contractors and relocating staff who need somewhere furnished for weeks rather than nights. The hospitals of the Waterloo Regional Health Network (the former Grand River and St. Mary's) add a steady stream of visiting families and travelling medical staff.",
       "That mix rewards a different strategy from a cottage or a downtown Toronto condo. The strongest months here are rarely the ones a nightly-rate model would predict, and for many properties a blend of longer stays and shorter gaps earns more than chasing weekend bookings.",
     ],
@@ -71,7 +71,7 @@ export const serviceAreas: ServiceArea[] = [
     heading: "Airbnb co-hosting in Kitchener, Waterloo and Cambridge",
     seoTitle: "Airbnb Co-Hosting in Kitchener-Waterloo",
     seoDescription:
-      "Airbnb co-hosting and rental management in Kitchener, Waterloo and Cambridge, from the team that runs three homes here. Waterloo and Kitchener rules explained.",
+      "Airbnb co-hosting and rental management in Kitchener, Waterloo and Cambridge, from the team that runs homes here. Waterloo and Kitchener rules explained.",
   },
 
   {
@@ -138,7 +138,7 @@ export const serviceAreas: ServiceArea[] = [
     summary:
       "Airbnb co-hosting in Waterloo, where a licence, an owner-occupancy rule and a 275-day cap apply, and where we run two homes.",
     intro: [
-      "Waterloo is where we run two of our homes: a four-bedroom pool house in Clair Hills and a pet-friendly three-bedroom house minutes from the University of Waterloo and Wilfrid Laurier. Both are family-sized homes, which is what this city's guests most often ask for.",
+      "Waterloo is where we run a pet-friendly three-bedroom house minutes from the University of Waterloo and Wilfrid Laurier. It is a family-sized home, which is what this city's guests most often ask for.",
       "Demand follows the universities and the tech sector rather than tourism. Co-op terms at the University of Waterloo start in January, May and September, Laurier adds its own calendar, and Uptown Waterloo and the research park bring contractors, researchers and relocating staff who stay for weeks. Move-in weekends and convocation bring visiting families.",
       "Waterloo also has one of the stricter regimes in the region. Before pricing or photos, the first question for an Airbnb co-host in Waterloo is whether your home can be licensed, and that depends on whether you live in it.",
     ],

@@ -120,7 +120,10 @@ export const propertyRecords: Property[] = [
       "The pool is open seasonally. The full, current house rules are on the Airbnb listing.",
     ],
     airbnbUrl: "https://www.airbnb.ca/rooms/1547199306785595304",
-    status: "active",
+    // Hidden 2026-12-09 while a deal is in progress: "draft" keeps it off every page, the
+    // sitemap and the chat. vercel.json redirects its old URLs to /properties/ meanwhile.
+    // To restore: set "active" again and remove those two redirects.
+    status: "draft",
     featured: true,
     spotlight: true,
     highlights: [
