@@ -12,7 +12,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/legal/privacy-policy",
 });
 
-const LAST_UPDATED = "2026-10-22";
+const LAST_UPDATED = "2026-12-09";
 
 const sections = [
   { id: "who-we-are", title: "Who we are" },
@@ -118,9 +118,12 @@ export default function PrivacyPolicyPage() {
           who need access details, or the provider that delivers form submissions to our inbox
         </li>
         <li>
-          Anthropic, which provides the AI model behind the website chat assistant. It receives the
-          messages you type into the chat in order to generate replies, and processes them outside
-          Canada, including in the United States.
+          Google, which provides the AI model (Gemini) behind the website chat assistant. It
+          receives the messages you type into the chat in order to generate replies, and processes
+          them outside Canada, including in the United States. Under the terms of the free Gemini
+          service we use, Google may also use those messages to improve its products, which can
+          include review by people at Google. This is another reason not to type personal details
+          into the chat.
         </li>
         <li>Booking platforms, where a stay is arranged through one</li>
         <li>Professional advisers, where required</li>
