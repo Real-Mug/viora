@@ -3,18 +3,30 @@ import type { ReactNode } from "react";
 /**
  * Renders the assistant's replies: paragraphs, "- " lists, **bold** and links.
  *
- * Builds React elements (never raw HTML), and only links to this site, WhatsApp or
- * email - any other URL the model writes is shown as plain text.
+ * Builds React elements (never raw HTML). Every URL is parsed with the URL API and
+ * checked against an allowlist: this site, Viora's own WhatsApp number and email, and
+ * the official sources the guides cite. Any other URL the model writes is plain text.
  */
-const SITE = /^https?:\/\/(www\.)?viorahosting\.com/i;
+const SITE_HOSTS = new Set(["viorahosting.com", "www.viorahosting.com"]);
+const WHATSAPP = "/15483501194";
+const EMAIL = "viorahosting@gmail.com";
 
-function safeHref(url: string): { href: string; external: boolean } | null {
-  if (url.startsWith("/")) return { href: url, external: false };
-  if (SITE.test(url)) return { href: url.replace(SITE, "") || "/", external: false };
-  if (/^https:\/\/wa\.me\/\d+/.test(url)) return { href: url, external: true };
-  if (/^mailto:[^\s@]+@[^\s@]+$/.test(url)) return { href: url, external: true };
-  if (trustedExternal(url)) return { href: url, external: true };
-  return null;
+function safeHref(raw: string): { href: string; external: boolean } | null {
+  let u: URL;
+  try {
+    u = new URL(raw, "https://www.viorahosting.com/");
+  } catch {
+    return null;
+  }
+  if (u.username || u.password || u.port) return null;
+  if ((u.protocol === "https:" || u.protocol === "http:") && SITE_HOSTS.has(u.hostname)) {
+    // Rebuilt from the parsed path, so "//evil.example" or "/\evil.example" can't escape the site.
+    return { href: "/" + u.pathname.replace(/^\/+/, "") + u.search + u.hash, external: false };
+  }
+  if (u.protocol === "mailto:") return u.pathname.toLowerCase() === EMAIL ? { href: `mailto:${EMAIL}`, external: true } : null;
+  if (u.protocol !== "https:") return null;
+  if (u.hostname === "wa.me") return u.pathname === WHATSAPP ? { href: `https://wa.me${WHATSAPP}`, external: true } : null;
+  return trustedExternal(u) ? { href: u.href, external: true } : null;
 }
 
 // Official sources the site's guides cite, plus Airbnb for property booking links.
@@ -22,17 +34,11 @@ const TRUSTED_HOSTS = [
   "canada.ca", "ontario.ca", "waterloo.ca", "kitchener.ca", "london.ca", "regionofwaterloo.ca",
   "engagewr.ca", "toronto.ca", "ottawa.ca", "hamilton.ca", "mississauga.ca",
   "condoauthorityontario.ca", "muskokalakes.ca", "lakeofbays.on.ca", "huntsville.ca",
-  "gravenhurst.ca", "bracebridge.ca", "airbnb.com", "airbnb.ca",
+  "gravenhurst.ca", "bracebridge.ca", "wrhn.ca", "airbnb.com", "airbnb.ca",
 ];
 
-function trustedExternal(url: string): boolean {
-  try {
-    const u = new URL(url);
-    if (u.protocol !== "https:" || u.username || u.password || u.port) return false;
-    return TRUSTED_HOSTS.some((h) => u.hostname === h || u.hostname.endsWith(`.${h}`));
-  } catch {
-    return false;
-  }
+function trustedExternal(u: URL): boolean {
+  return TRUSTED_HOSTS.some((h) => u.hostname === h || u.hostname.endsWith(`.${h}`));
 }
 
 function inline(text: string, key: string): ReactNode[] {

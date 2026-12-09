@@ -93,9 +93,11 @@ export function ContactForm({ sourcePath = "/contact" }: { sourcePath?: string }
     const guests = params.get("guests");
     const name = property.replace(/[^a-z0-9-]/gi, "").replace(/-/g, " ");
 
-    const parts = [`I would like to enquire about ${name}.`];
-    if (from && to) parts.push(`Dates: ${from} to ${to}.`);
-    if (guests) parts.push(`Guests: ${guests}.`);
+    // Only well-formed values are copied in, so a crafted link can't pre-fill arbitrary text.
+    const isDate = (v: string | null): v is string => !!v && /^\d{4}-\d{2}-\d{2}$/.test(v);
+    const parts = [`I would like to enquire about ${name.slice(0, 80)}.`];
+    if (isDate(from) && isDate(to)) parts.push(`Dates: ${from} to ${to}.`);
+    if (guests && /^\d{1,2}$/.test(guests)) parts.push(`Guests: ${guests}.`);
 
     setValues((current) => ({
       ...current,

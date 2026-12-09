@@ -50,7 +50,8 @@ const TOPIC_SUBJECTS: Record<string, string> = {
 
 export function subjectFor(payload: SubmitPayload): string {
   if (payload.kind === "host-lead") {
-    const city = typeof payload.data.city === "string" ? payload.data.city.trim() : "";
+    // One line only: the subject becomes an email header.
+    const city = typeof payload.data.city === "string" ? payload.data.city.replace(/[\r\n]+/g, " ").trim().slice(0, 80) : "";
     return city ? `New property owner lead: ${city}` : "New property owner lead";
   }
   const topic = typeof payload.data.topic === "string" ? payload.data.topic : "";
@@ -79,6 +80,9 @@ export async function submitLead(payload: SubmitPayload): Promise<SubmitResult> 
         sourcePath: payload.sourcePath,
         submittedAt: new Date().toISOString(),
         _subject: subjectFor(payload),
+        // Formspree's own honeypot: a filled value marks the submission as spam on
+        // their side too, for bots that skip the browser checks.
+        _gotcha: typeof payload.data.website === "string" ? payload.data.website : "",
         ...clean(payload.data),
       }),
     });

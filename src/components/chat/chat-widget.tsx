@@ -42,7 +42,18 @@ export function ChatWidget() {
   useEffect(() => {
     try {
       const saved = sessionStorage.getItem(STORE);
-      if (saved) setMessages(JSON.parse(saved) as Msg[]);
+      const parsed: unknown = saved ? JSON.parse(saved) : null;
+      // Only restore well-formed messages; anything else in storage is ignored.
+      if (Array.isArray(parsed))
+        setMessages(
+          parsed
+            .filter(
+              (m): m is Msg =>
+                !!m && typeof m === "object" && (m.role === "user" || m.role === "assistant") && typeof m.content === "string",
+            )
+            .map((m) => ({ role: m.role, content: m.content.slice(0, 8000), ...(m.error ? { error: true } : {}) }))
+            .slice(-30),
+        );
     } catch {
       /* storage blocked: start empty */
     }

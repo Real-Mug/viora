@@ -20,7 +20,7 @@
 import { z } from "zod";
 
 const MODEL = process.env.GEMINI_MODEL?.trim() || "gemini-3.1-flash-lite";
-const MAX_HISTORY = 12; // messages sent to the model (6 exchanges)
+const MAX_HISTORY = 8; // messages sent to the model (4 exchanges)
 const MAX_CHARS = 1500; // per message
 const RATE = { windowMs: 10 * 60_000, max: 20 }; // 20 messages per IP per 10 minutes
 const KNOWLEDGE_TTL_MS = 10 * 60_000;
@@ -59,15 +59,35 @@ const Body = z.object({
 const hits = new Map();
 /** @type {Index | null} */
 let index = null;
+let knowledgeFailedAt = 0;
 
-/** @param {string} ip */
+/**
+ * Per-IP sliding window, per function instance. A first line of defence only: the Vercel
+ * Firewall rate-limit rule on /api/chat is what holds across instances.
+ * @param {string} ip
+ */
 function limited(ip) {
   const now = Date.now();
   const recent = (hits.get(ip) ?? []).filter((t) => now - t < RATE.windowMs);
+  hits.delete(ip); // re-inserted below, so the Map stays in least-recently-seen order
+  if (recent.length >= RATE.max) {
+    hits.set(ip, recent); // refused requests are not recorded, so the list can't grow
+    return true;
+  }
   recent.push(now);
   hits.set(ip, recent);
-  if (hits.size > 5000) hits.clear(); // keep memory bounded on a long-lived instance
-  return recent.length > RATE.max;
+  // Keep memory bounded: drop the least recently seen addresses, not everyone's history.
+  for (const key of hits.keys()) {
+    if (hits.size <= 5000) break;
+    hits.delete(key);
+  }
+  return false;
+}
+
+/** The client address Vercel reports, with IPv6 grouped by /64 (one home or device). @param {Request} request */
+function clientIp(request) {
+  const raw = (request.headers.get("x-real-ip") ?? request.headers.get("x-forwarded-for") ?? "").split(",")[0]?.trim() || "unknown";
+  return raw.includes(":") ? raw.split(":").slice(0, 4).join(":") : raw;
 }
 
 const STOP = new Set(
@@ -154,10 +174,24 @@ function relevant(idx, query) {
 /** @param {string} requestUrl @returns {Promise<Index>} */
 async function loadIndex(requestUrl) {
   if (index && Date.now() - index.at < KNOWLEDGE_TTL_MS) return index;
-  const res = await fetch(new URL("/chat-knowledge.txt", requestUrl), { headers: { accept: "text/plain" } });
-  if (!res.ok) throw new Error(`knowledge fetch failed: ${res.status}`);
-  index = buildIndex(await res.text());
-  return index;
+  // After a failure, wait 30 s before trying again, serving the stale index meanwhile if there is one.
+  if (Date.now() - knowledgeFailedAt < 30_000) {
+    if (index) return index;
+    throw new Error("knowledge recently unavailable");
+  }
+  try {
+    const res = await fetch(new URL("/chat-knowledge.txt", requestUrl), {
+      headers: { accept: "text/plain" },
+      signal: AbortSignal.timeout(5_000),
+    });
+    if (!res.ok) throw new Error(`knowledge fetch failed: ${res.status}`);
+    index = buildIndex(await res.text());
+    return index;
+  } catch (e) {
+    knowledgeFailedAt = Date.now();
+    if (index) return index;
+    throw e;
+  }
 }
 
 /** @param {number} status @param {string} error */
@@ -167,11 +201,21 @@ const json = (status, error) =>
 /** @param {Request} request @returns {Promise<Response>} */
 export async function POST(request) {
   // Same-origin only: the widget on viorahosting.com (or a preview of it) may call this.
-  const origin = request.headers.get("origin");
+  // (Scripts can fake an Origin header: this stops other websites' pages, not bots.)
   const host = request.headers.get("x-forwarded-host") ?? request.headers.get("host");
-  if (!origin || !host || new URL(origin).host !== host) return json(403, "Forbidden");
+  let originHost = "";
+  try {
+    originHost = new URL(request.headers.get("origin") ?? "").host;
+  } catch {
+    return json(403, "Forbidden"); // missing, "null" or malformed Origin
+  }
+  if (!host || originHost !== host) return json(403, "Forbidden");
 
-  const ip = (request.headers.get("x-forwarded-for") ?? "").split(",")[0]?.trim() || "unknown";
+  if (Number(request.headers.get("content-length") ?? 0) > 60_000) {
+    return json(413, "That conversation is too long. Please start a new chat.");
+  }
+
+  const ip = clientIp(request);
   if (limited(ip)) return json(429, "You've sent a lot of messages in a short time. Please wait a few minutes, or message us on WhatsApp.");
 
   const raw = await request.text();
@@ -206,6 +250,8 @@ export async function POST(request) {
   const asked = history.filter((m) => m.role === "user").slice(-2).map((m) => m.content).join(" ");
   const knowledge = `<knowledge>\n<basics>\n${idx.homeIntro}\n</basics>\n\n${relevant(idx, asked)}\n\n<all_pages>\n${idx.pageList}\n</all_pages>\n</knowledge>`;
 
+  // Aborted when the visitor closes the chat mid-reply, so Gemini stops generating.
+  const upstreamAbort = new AbortController();
   let upstream;
   try {
     upstream = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(MODEL)}:streamGenerateContent?alt=sse`, {
@@ -216,7 +262,7 @@ export async function POST(request) {
         contents: history.map((m) => ({ role: m.role === "assistant" ? "model" : "user", parts: [{ text: m.content }] })),
         generationConfig: { maxOutputTokens: 1024, temperature: 0.3 },
       }),
-      signal: AbortSignal.timeout(45_000),
+      signal: AbortSignal.any([upstreamAbort.signal, AbortSignal.timeout(45_000)]),
     });
   } catch (e) {
     console.error("chat: Gemini request failed", e instanceof Error ? e.name : e);
@@ -232,10 +278,13 @@ export async function POST(request) {
   const reader = upstream.body.getReader();
   const decoder = new TextDecoder();
   const encoder = new TextEncoder();
+  let cancelled = false;
   const body = new ReadableStream({
     async start(controller) {
       /** @param {string} s */
-      const write = (s) => controller.enqueue(encoder.encode(s));
+      const write = (s) => {
+        if (!cancelled) controller.enqueue(encoder.encode(s));
+      };
       let buf = "";
       let finish = "";
       let wrote = false;
@@ -279,11 +328,22 @@ export async function POST(request) {
         }
         console.log(`chat: model=${MODEL} in=${usage.promptTokenCount ?? 0} out=${usage.candidatesTokenCount ?? 0} thoughts=${usage.thoughtsTokenCount ?? 0} finish=${finish}`);
       } catch (e) {
-        console.error("chat: stream error", e instanceof Error ? e.message : e);
-        write("\n\nSorry, something went wrong on our side. Please try again, or message us on WhatsApp.");
+        if (!cancelled) {
+          console.error("chat: stream error", e instanceof Error ? e.message : e);
+          write("\n\nSorry, something went wrong on our side. Please try again, or message us on WhatsApp.");
+        }
       } finally {
-        controller.close();
+        try {
+          controller.close();
+        } catch {
+          /* already closed by a cancel */
+        }
       }
+    },
+    cancel() {
+      cancelled = true;
+      upstreamAbort.abort();
+      reader.cancel().catch(() => {});
     },
   });
 
