@@ -11,7 +11,8 @@
   "redirects": [
     { "source": "/list-your-property", "destination": "/become-a-host/", "permanent": true },
     { "source": "/list-your-property/", "destination": "/become-a-host/", "permanent": true },
-    { "source": "/properties/4br-pool-house-waterloo/:path*", "destination": "/properties/", "permanent": false },
+    { "source": "/properties/4br-pool-house-waterloo", "destination": "/properties/", "permanent": false },
+    { "source": "/properties/4br-pool-house-waterloo/", "destination": "/properties/", "permanent": false },
     { "source": "/images/properties/4br-pool-house-waterloo/:path*", "destination": "/properties/", "permanent": false }
   ],
   "headers": [
