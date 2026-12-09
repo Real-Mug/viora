@@ -13,7 +13,26 @@ function safeHref(url: string): { href: string; external: boolean } | null {
   if (SITE.test(url)) return { href: url.replace(SITE, "") || "/", external: false };
   if (/^https:\/\/wa\.me\/\d+/.test(url)) return { href: url, external: true };
   if (/^mailto:[^\s@]+@[^\s@]+$/.test(url)) return { href: url, external: true };
+  if (trustedExternal(url)) return { href: url, external: true };
   return null;
+}
+
+// Official sources the site's guides cite, plus Airbnb for property booking links.
+const TRUSTED_HOSTS = [
+  "canada.ca", "ontario.ca", "waterloo.ca", "kitchener.ca", "london.ca", "regionofwaterloo.ca",
+  "engagewr.ca", "toronto.ca", "ottawa.ca", "hamilton.ca", "mississauga.ca",
+  "condoauthorityontario.ca", "muskokalakes.ca", "lakeofbays.on.ca", "huntsville.ca",
+  "gravenhurst.ca", "bracebridge.ca", "airbnb.com", "airbnb.ca",
+];
+
+function trustedExternal(url: string): boolean {
+  try {
+    const u = new URL(url);
+    if (u.protocol !== "https:" || u.username || u.password || u.port) return false;
+    return TRUSTED_HOSTS.some((h) => u.hostname === h || u.hostname.endsWith(`.${h}`));
+  } catch {
+    return false;
+  }
 }
 
 function inline(text: string, key: string): ReactNode[] {
