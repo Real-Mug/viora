@@ -365,7 +365,7 @@ export const propertyRecords: Property[] = [
     houseRules: [
       "Check-in after 3:00 p.m. and checkout before 12:00 p.m.",
       "Maximum six guests. No pets.",
-      "Quiet hours from 11:00 p.m. to 7:00 a.m.",
+      "Quiet hours from 10:00 p.m. to 8:00 a.m.",
       "No parties or events, no smoking, and no commercial photography.",
       "The townhouse has stairs between levels and may not suit guests with limited mobility.",
       "The full, current house rules are on the Airbnb listing.",
