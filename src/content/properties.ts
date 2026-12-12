@@ -56,7 +56,7 @@ const CREATED = "2026-09-20T00:00:00.000Z";
 const UPDATED = "2026-09-20T00:00:00.000Z";
 
 /** The date the Airbnb ratings below were last read off the listing pages. */
-const RATINGS_CHECKED = "2026-09-20";
+const RATINGS_CHECKED = "2026-12-12";
 
 export const propertyRecords: Property[] = [
   /*
@@ -242,16 +242,16 @@ export const propertyRecords: Property[] = [
     airbnbUrl: "https://www.airbnb.ca/rooms/1526494136675906363",
     externalRating: {
       source: "airbnb",
-      ratingValue: 4.83,
-      reviewCount: 12,
+      ratingValue: 4.78,
+      reviewCount: 23,
       url: "https://www.airbnb.ca/rooms/1526494136675906363",
       categories: [
-        { label: "Cleanliness", value: 4.5 },
-        { label: "Accuracy", value: 4.8 },
+        { label: "Cleanliness", value: 4.4 },
+        { label: "Accuracy", value: 4.7 },
         { label: "Check-in", value: 4.9 },
-        { label: "Communication", value: 5.0 },
-        { label: "Location", value: 4.7 },
-        { label: "Value", value: 4.8 },
+        { label: "Communication", value: 4.9 },
+        { label: "Location", value: 4.8 },
+        { label: "Value", value: 4.7 },
       ],
       checkedAt: RATINGS_CHECKED,
     },
@@ -388,7 +388,7 @@ export const propertyRecords: Property[] = [
         { label: "Location", value: 4.9 },
         { label: "Value", value: 4.6 },
       ],
-      checkedAt: "2026-12-12",
+      checkedAt: RATINGS_CHECKED,
     },
     status: "active",
     featured: true,
