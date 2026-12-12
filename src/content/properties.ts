@@ -363,7 +363,7 @@ export const propertyRecords: Property[] = [
       { file: "10-exterior.webp", alt: "Brick-fronted townhouse with a garage and front garden" },
     ]),
     houseRules: [
-      "Check-in after 3:00 p.m. and checkout before 12:00 p.m.",
+      "Check-in after 4:00 p.m. and checkout before 11:00 a.m.",
       "Maximum six guests. No pets.",
       "Quiet hours from 10:00 p.m. to 8:00 a.m.",
       "No parties or events, no smoking, and no commercial photography.",
