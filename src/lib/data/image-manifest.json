@@ -406,7 +406,7 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/04-dining.webp": {
+  "/images/properties/spacious-3br-house-waterloo/04-kitchen-dining.webp": {
     "width": 1600,
     "height": 1067,
     "widths": [
@@ -420,7 +420,7 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/05-bedroom-one.webp": {
+  "/images/properties/spacious-3br-house-waterloo/05-dining.webp": {
     "width": 1600,
     "height": 1067,
     "widths": [
@@ -434,7 +434,7 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/06-bedroom-two.webp": {
+  "/images/properties/spacious-3br-house-waterloo/06-entrance.webp": {
     "width": 1600,
     "height": 1067,
     "widths": [
@@ -448,7 +448,7 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/07-bedroom-three.webp": {
+  "/images/properties/spacious-3br-house-waterloo/07-bedroom-one.webp": {
     "width": 1600,
     "height": 1067,
     "widths": [
@@ -462,7 +462,7 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/08-bathroom.webp": {
+  "/images/properties/spacious-3br-house-waterloo/08-bedroom-two.webp": {
     "width": 1600,
     "height": 1067,
     "widths": [
@@ -476,7 +476,7 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/09-workspace.webp": {
+  "/images/properties/spacious-3br-house-waterloo/09-bedroom-three.webp": {
     "width": 1600,
     "height": 1067,
     "widths": [
@@ -490,7 +490,7 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/10-backyard.webp": {
+  "/images/properties/spacious-3br-house-waterloo/10-bathroom.webp": {
     "width": 1600,
     "height": 1067,
     "widths": [
@@ -504,7 +504,49 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/11-exterior.webp": {
+  "/images/properties/spacious-3br-house-waterloo/11-bathroom-two.webp": {
+    "width": 1600,
+    "height": 1067,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/12-workspace.webp": {
+    "width": 1600,
+    "height": 1067,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/13-backyard.webp": {
+    "width": 1600,
+    "height": 1067,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/14-exterior.webp": {
     "width": 1600,
     "height": 1067,
     "widths": [
