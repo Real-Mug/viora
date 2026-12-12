@@ -226,7 +226,7 @@
   },
   "/images/properties/modern-2br-townhome-kitchener/01-living-room.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -238,9 +238,9 @@
       1600
     ]
   },
-  "/images/properties/modern-2br-townhome-kitchener/02-living-dining.webp": {
+  "/images/properties/modern-2br-townhome-kitchener/02-bedroom.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -253,8 +253,8 @@
     ]
   },
   "/images/properties/modern-2br-townhome-kitchener/03-kitchen.webp": {
-    "width": 1600,
-    "height": 1067,
+    "width": 1200,
+    "height": 1600,
     "widths": [
       96,
       176,
@@ -262,13 +262,12 @@
       384,
       640,
       828,
-      1200,
-      1600
+      1200
     ]
   },
-  "/images/properties/modern-2br-townhome-kitchener/04-kitchen-dining.webp": {
-    "width": 1600,
-    "height": 1067,
+  "/images/properties/modern-2br-townhome-kitchener/04-exterior.webp": {
+    "width": 1200,
+    "height": 1600,
     "widths": [
       96,
       176,
@@ -276,13 +275,12 @@
       384,
       640,
       828,
-      1200,
-      1600
+      1200
     ]
   },
-  "/images/properties/modern-2br-townhome-kitchener/05-bedroom-one.webp": {
-    "width": 1600,
-    "height": 1067,
+  "/images/properties/modern-2br-townhome-kitchener/05-living-room.webp": {
+    "width": 1200,
+    "height": 1600,
     "widths": [
       96,
       176,
@@ -290,13 +288,12 @@
       384,
       640,
       828,
-      1200,
-      1600
+      1200
     ]
   },
-  "/images/properties/modern-2br-townhome-kitchener/06-bedroom-two.webp": {
-    "width": 1600,
-    "height": 1067,
+  "/images/properties/modern-2br-townhome-kitchener/06-living-room.webp": {
+    "width": 1200,
+    "height": 1600,
     "widths": [
       96,
       176,
@@ -304,13 +301,12 @@
       384,
       640,
       828,
-      1200,
-      1600
+      1200
     ]
   },
-  "/images/properties/modern-2br-townhome-kitchener/07-bathroom.webp": {
-    "width": 1600,
-    "height": 1067,
+  "/images/properties/modern-2br-townhome-kitchener/07-living-room.webp": {
+    "width": 1200,
+    "height": 1600,
     "widths": [
       96,
       176,
@@ -318,13 +314,12 @@
       384,
       640,
       828,
-      1200,
-      1600
+      1200
     ]
   },
   "/images/properties/modern-2br-townhome-kitchener/08-workspace.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -336,9 +331,9 @@
       1600
     ]
   },
-  "/images/properties/modern-2br-townhome-kitchener/09-laundry.webp": {
+  "/images/properties/modern-2br-townhome-kitchener/09-bedroom-two.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -350,9 +345,416 @@
       1600
     ]
   },
-  "/images/properties/modern-2br-townhome-kitchener/10-exterior.webp": {
+  "/images/properties/modern-2br-townhome-kitchener/10-balcony.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/11-stairs.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/12-stairs.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/13-kitchen.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/14-laundry.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/15-entrance.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/16-bathroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/17-balcony-door.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/18-balcony-view.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/19-bedroom-two.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/20-bathroom-two.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/21-kitchen.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/22-balcony.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/23-bathroom.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/24-bathroom.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/25-powder-room.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/26-powder-room.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/27-closet.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/28-hallway.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/29-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/30-living-room.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/31-kitchen.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/32-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/33-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/34-bedroom-two.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/35-neighbourhood.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/36-balcony.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/37-balcony.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/38-exterior.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/39-neighbourhood.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/modern-2br-townhome-kitchener/40-neighbourhood.webp": {
+    "width": 1600,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -366,7 +768,7 @@
   },
   "/images/properties/spacious-3br-house-waterloo/01-living-room.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -378,9 +780,9 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/02-second-living.webp": {
+  "/images/properties/spacious-3br-house-waterloo/02-exterior.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 993,
     "widths": [
       96,
       176,
@@ -392,9 +794,9 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/03-kitchen.webp": {
+  "/images/properties/spacious-3br-house-waterloo/03-backyard.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -406,9 +808,9 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/04-kitchen-dining.webp": {
+  "/images/properties/spacious-3br-house-waterloo/04-living-room-sofas.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -420,9 +822,9 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/05-dining.webp": {
+  "/images/properties/spacious-3br-house-waterloo/05-living-room-tv.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -434,9 +836,9 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/06-entrance.webp": {
+  "/images/properties/spacious-3br-house-waterloo/06-bedroom.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -448,9 +850,9 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/07-bedroom-one.webp": {
+  "/images/properties/spacious-3br-house-waterloo/07-bedroom.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -462,9 +864,9 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/08-bedroom-two.webp": {
+  "/images/properties/spacious-3br-house-waterloo/08-bedroom.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -476,9 +878,9 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/09-bedroom-three.webp": {
+  "/images/properties/spacious-3br-house-waterloo/09-living-dining.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -490,9 +892,9 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/10-bathroom.webp": {
+  "/images/properties/spacious-3br-house-waterloo/10-living-room.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -504,9 +906,9 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/11-bathroom-two.webp": {
+  "/images/properties/spacious-3br-house-waterloo/11-living-room.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -518,9 +920,9 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/12-workspace.webp": {
+  "/images/properties/spacious-3br-house-waterloo/12-kitchen-dining.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -532,9 +934,9 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/13-backyard.webp": {
+  "/images/properties/spacious-3br-house-waterloo/13-dining.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -546,9 +948,22 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-house-waterloo/14-exterior.webp": {
+  "/images/properties/spacious-3br-house-waterloo/14-hallway.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/15-backyard.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 986,
     "widths": [
       96,
       176,
@@ -558,11 +973,615 @@
       828,
       1200,
       1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/16-exterior-winter.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/17-backyard.webp": {
+    "width": 1600,
+    "height": 978,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/18-backyard.webp": {
+    "width": 1600,
+    "height": 993,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/19-laundry.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/20-bathroom.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/21-shower.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/22-pantry.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/23-workspace.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/24-powder-room.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/25-dining-nook.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/26-second-living.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/27-bathroom.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/28-second-living.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/29-patio-door.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/30-second-living.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/31-patio.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/32-backyard.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/33-backyard.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/34-backyard.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/35-backyard.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/36-kitchen.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/37-kitchen.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/38-dining.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/39-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/40-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/41-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/42-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/43-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/44-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/45-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/46-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/47-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/48-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/49-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/50-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/51-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/52-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/53-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/54-bathroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/55-bathroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/56-bathroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/57-hallway.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/58-linen-closet.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-house-waterloo/59-hallway.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
     ]
   },
   "/images/properties/spacious-3br-townhouse-london/01-living-room.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -574,9 +1593,22 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-townhouse-london/02-fireplace.webp": {
+  "/images/properties/spacious-3br-townhouse-london/02-living-room.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/03-living-room.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -588,9 +1620,9 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-townhouse-london/03-kitchen.webp": {
+  "/images/properties/spacious-3br-townhouse-london/04-fireplace.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -602,9 +1634,22 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-townhouse-london/04-dining.webp": {
+  "/images/properties/spacious-3br-townhouse-london/05-kitchen.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/06-bedroom.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -616,9 +1661,9 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-townhouse-london/05-bedroom-one.webp": {
+  "/images/properties/spacious-3br-townhouse-london/07-bedroom.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -630,9 +1675,9 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-townhouse-london/06-bedroom-two.webp": {
+  "/images/properties/spacious-3br-townhouse-london/08-bedroom.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -644,9 +1689,9 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-townhouse-london/07-workspace.webp": {
+  "/images/properties/spacious-3br-townhouse-london/09-bedroom.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -658,9 +1703,22 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-townhouse-london/08-bedroom-three.webp": {
+  "/images/properties/spacious-3br-townhouse-london/10-bedroom.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/11-workspace.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -672,9 +1730,9 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-townhouse-london/09-bathroom.webp": {
+  "/images/properties/spacious-3br-townhouse-london/12-bedroom.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -686,9 +1744,9 @@
       1600
     ]
   },
-  "/images/properties/spacious-3br-townhouse-london/10-exterior.webp": {
+  "/images/properties/spacious-3br-townhouse-london/13-bedroom.webp": {
     "width": 1600,
-    "height": 1067,
+    "height": 1200,
     "widths": [
       96,
       176,
@@ -698,6 +1756,433 @@
       828,
       1200,
       1600
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/14-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/15-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/16-twin-room.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/17-twin-room.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/18-twin-room.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/19-twin-room.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/20-bathtub.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/21-dining.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/22-dining.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/23-dining.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/24-coffee-maker.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/25-kitchen.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/26-kitchen.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/27-kitchen.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/28-kitchen-drawer.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/29-cupboard.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/30-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/31-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/32-bedroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/33-bathroom.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/34-bathroom.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/35-bathroom.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/36-bathroom.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/37-bathroom.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/38-powder-room.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/39-exterior.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/40-entrance.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/41-exterior.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/42-living-room.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/43-fireplace.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/44-living-room.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ]
+  },
+  "/images/properties/spacious-3br-townhouse-london/45-welcome.webp": {
+    "width": 1200,
+    "height": 1600,
+    "widths": [
+      96,
+      176,
+      256,
+      384,
+      640,
+      828,
+      1200
     ]
   }
 }
