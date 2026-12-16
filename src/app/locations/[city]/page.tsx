@@ -6,11 +6,11 @@ import { InlineLinks } from "@/components/ui/inline-links";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { PropertyCard } from "@/components/property/property-card";
 import { PageHero } from "@/components/marketing/hero";
-import { CtaBand, ServicesGrid } from "@/components/marketing/sections";
+import { CtaBand, FaqSection, ServicesGrid } from "@/components/marketing/sections";
 import { JsonLd } from "@/components/seo/json-ld";
 import { ButtonLink } from "@/components/ui/button";
 import { Note } from "@/components/ui/card";
-import { IconInfo, IconMapPin } from "@/components/ui/icons";
+import { IconInfo, IconMapPin, IconStar } from "@/components/ui/icons";
 import { Container, Section, SectionHeading } from "@/components/ui/section";
 import { activeServiceAreas, getServiceArea, provinceHub, serviceAreas } from "@/content/locations";
 import { getPost, sortedPosts } from "@/content/posts";
@@ -22,6 +22,7 @@ import { PROVINCE_NAMES } from "@/lib/types/property";
 import type { Service } from "@/lib/types/service";
 import {
   breadcrumbSchema,
+  faqSchema,
   graph,
   serviceAreaSchema,
   webPageSchema,
@@ -79,6 +80,11 @@ export default async function LocationPage({ params }: Params) {
     .filter((post) => post !== undefined)
     .slice(0, 3);
 
+  // Pages that open with the management section shift every later band by one,
+  // so light and sunken backgrounds keep alternating.
+  const { management } = area;
+  const [even, odd] = management ? (["sunken", "default"] as const) : (["default", "sunken"] as const);
+
   const crumbs: Crumb[] = [
     { name: "Home", path: "/" },
     { name: "Service Areas", path: "/locations" },
@@ -97,6 +103,7 @@ export default async function LocationPage({ params }: Params) {
           }),
           breadcrumbSchema(crumbs),
           serviceAreaSchema(area),
+          faqSchema(area.faqs ?? []),
         )}
       />
 
@@ -117,7 +124,62 @@ export default async function LocationPage({ params }: Params) {
         }
       />
 
-      <Section>
+      {/* --- What we do here ------------------------------------------------- */}
+      {management ? (
+        <Section aria-labelledby="management-heading">
+          <Container>
+            <div className="grid gap-12 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-16">
+              <div className="prose-viora">
+                <h2 id="management-heading">{management.heading}</h2>
+                {management.intro.map((paragraph) => (
+                  <p key={paragraph.slice(0, 40)}>{paragraph}</p>
+                ))}
+              </div>
+
+              {localProperties.items.length > 0 ? (
+                <div className="self-start rounded-(--radius-panel) border border-line bg-surface-raised p-6 shadow-subtle sm:p-7">
+                  <h3 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-brass-700">
+                    {localProperties.items.length === 1 ? "The home" : "Homes"} we run in {area.city}
+                  </h3>
+                  <ul className="mt-4 grid gap-5">
+                    {localProperties.items.map((property) => (
+                      <li key={property.id}>
+                        <Link
+                          href={`/properties/${property.slug}`}
+                          className="font-medium text-ink underline-offset-4 hover:text-evergreen-800 hover:underline"
+                        >
+                          {property.name}
+                        </Link>
+                        {property.externalRating ? (
+                          <p className="mt-1.5 flex items-center gap-1.5 text-[0.9375rem] text-ink-muted">
+                            <IconStar className="h-4 w-4 text-brass-600" />
+                            {property.externalRating.ratingValue.toFixed(2)} from{" "}
+                            {property.externalRating.reviewCount} Airbnb reviews
+                          </p>
+                        ) : null}
+                        <p className="mt-1.5 text-[0.9375rem] leading-relaxed text-ink-muted">
+                          {property.summary}
+                        </p>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null}
+            </div>
+
+            <div className="mt-12 grid gap-8 md:grid-cols-2">
+              {management.points.map((point) => (
+                <div key={point.title} className="border-t border-line pt-5">
+                  <h3 className="text-[1.125rem] text-ink">{point.title}</h3>
+                  <p className="mt-2.5 text-[0.9375rem] leading-relaxed text-ink-muted">{point.body}</p>
+                </div>
+              ))}
+            </div>
+          </Container>
+        </Section>
+      ) : null}
+
+      <Section tone={even}>
         <Container>
           <div className="grid gap-12 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-16">
             <div className="prose-viora">
@@ -150,7 +212,7 @@ export default async function LocationPage({ params }: Params) {
       </Section>
 
       {/* --- Local operating context ---------------------------------------- */}
-      <Section tone="sunken" aria-labelledby="local-notes-heading">
+      <Section tone={odd} aria-labelledby="local-notes-heading">
         <Container>
           <SectionHeading
             id="local-notes-heading"
@@ -183,7 +245,7 @@ export default async function LocationPage({ params }: Params) {
       </Section>
 
       {/* --- Services -------------------------------------------------------- */}
-      <Section aria-labelledby="local-services-heading">
+      <Section tone={even} aria-labelledby="local-services-heading">
         <Container>
           <SectionHeading
             id="local-services-heading"
@@ -202,13 +264,13 @@ export default async function LocationPage({ params }: Params) {
 
       {/* --- Local properties ------------------------------------------------ */}
       {localProperties.items.length > 0 ? (
-        <Section tone="sunken" aria-labelledby="local-properties-heading">
+        <Section tone={odd} aria-labelledby="local-properties-heading">
           <Container>
             <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
               <SectionHeading
                 id="local-properties-heading"
                 eyebrow="Properties"
-                title={isHub ? `Homes we manage in ${area.city}` : `Properties in and around ${area.city}`}
+                title={`Homes we manage in ${area.city}`}
               />
               <ButtonLink href="/properties" variant="secondary" className="shrink-0">
                 All properties
@@ -222,6 +284,15 @@ export default async function LocationPage({ params }: Params) {
           </Container>
         </Section>
       ) : null}
+
+      {/* --- Local questions ------------------------------------------------ */}
+      <FaqSection
+        items={area.faqs ?? []}
+        eyebrow="Questions"
+        title={`Airbnb in ${area.city}: what owners ask`}
+        tone="sunken"
+        headingId="local-faq-heading"
+      />
 
       {/* --- Internal links -------------------------------------------------- */}
       <Section aria-labelledby="more-heading">

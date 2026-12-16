@@ -29,6 +29,19 @@ export type ServiceArea = {
   summary: string;
   /** Page intro paragraphs - must be specific to this market. */
   intro: string[];
+  /**
+   * What managing a home here involves. Shown first on the page, for cities
+   * where the team runs a home. Must be specific to the market.
+   */
+  management?: {
+    heading: string;
+    intro: string[];
+    points: { title: string; body: string }[];
+  };
+  /** Questions local owners ask. Same sourcing rules as localNotes. */
+  faqs?: { question: string; answer: string }[];
+  /** Date the page content last really changed (sitemap lastmod). */
+  updatedAt?: string;
   /** Neighbourhoods or sub-regions covered. */
   areasServed: string[];
   /**

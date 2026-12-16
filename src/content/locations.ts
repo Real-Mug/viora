@@ -48,7 +48,7 @@ export const serviceAreas: ServiceArea[] = [
       {
         title: "The rules differ between Kitchener and Waterloo, and the gap is large",
         body:
-          "These are neighbouring cities with opposite regimes, so the address decides the strategy. The City of Waterloo licenses short-term rentals - defined as stays of 30 days or less - and requires that the owner lives in the unit, caps rentals at 275 days a year, and adds criminal record checks and further documentation for applications from 1 July 2026. Kitchener council rejected a proposed licensing programme in 2025 and currently has no equivalent licence. Confirm the current position with the city your property sits in before listing: this is the single most consequential local fact in the region, and it has changed more than once.",
+          "Each city has its own page: [Airbnb management in Kitchener](/locations/kitchener) and [Airbnb management in Waterloo](/locations/waterloo). These are neighbouring cities with opposite regimes, so the address decides the strategy. The City of Waterloo licenses short-term rentals - defined as stays of 30 days or less - and requires that the owner lives in the unit, caps rentals at 275 days a year, and adds criminal record checks and further documentation for applications from 1 July 2026. Kitchener council rejected a proposed licensing programme in 2025 and currently has no equivalent licence. Confirm the current position with the city your property sits in before listing: this is the single most consequential local fact in the region, and it has changed more than once.",
       },
       {
         title: "Stays over 30 days are a different product, not a fallback",
@@ -82,11 +82,64 @@ export const serviceAreas: ServiceArea[] = [
     propertyQuery: { city: "Kitchener" },
     guides: ["ontario-short-term-rental-rules", "how-much-does-an-airbnb-co-host-charge-canada"],
     summary:
-      "Airbnb co-hosting in Kitchener, a city with no short-term rental licence today, where we run a two-bedroom townhome.",
+      "Airbnb management and co-hosting in Kitchener, a city with no short-term rental licence today, where we run a two-bedroom townhome.",
     intro: [
       "Kitchener is where we run a modern two-bedroom townhome: three levels, free parking, a workspace and self check-in, minutes from Highway 7/8 and the 401. It is a good example of what works here, and running it is where the notes below come from.",
       "Kitchener's guests come for the same institutions that drive the rest of Waterloo Region, plus a few of its own. Both main hospitals of the Waterloo Regional Health Network are in Kitchener - WRHN @ Midtown (formerly Grand River Hospital) and WRHN @ Queen's Blvd. (formerly St. Mary's) - and bring visiting families and travelling medical staff. Conestoga College's main campus is in Doon, and the tech offices in Downtown Kitchener bring contractors and relocating staff who need a furnished place for weeks rather than nights. Oktoberfest fills the city in October.",
       "The biggest difference from Waterloo next door is the rulebook. Kitchener decided in 2025 not to license short-term rentals, so the question here is less whether a home may be listed and more how to run it well and stay a good neighbour. For Airbnb management in Kitchener that means clear house rules, quick replies to guests and turnovers that keep the home in good shape.",
+    ],
+    updatedAt: "2026-12-16",
+    management: {
+      heading: "Airbnb management in Kitchener, by a team that hosts here",
+      intro: [
+        "Viora Hosting runs short-term rentals in Kitchener for owners who would rather not handle the day-to-day. The listing stays in your own Airbnb account and Airbnb pays you directly. We take on the guest messages, pricing, cleaning, supplies and repairs, and send you a clear report every month.",
+        "It starts with a visit to your home. We walk through it with you, stage it and get it ready for guests, and put our fee and the scope in writing before anything begins.",
+      ],
+      points: [
+        {
+          title: "Guests and arrivals",
+          body: "Our Kitchener townhome runs on self check-in, so late arrivals off the 401 are not a problem. We set yours up the same way where the lock allows, and answer guests from first question to checkout.",
+        },
+        {
+          title: "Pricing for Kitchener's calendar",
+          body: "Oktoberfest, college terms, hospital visits and contract work all move demand here. We review rates and minimum stays against what is coming up, not one flat price for the year.",
+        },
+        {
+          title: "Cleaning and turnovers",
+          body: "Turnovers are booked against the live calendar and done to a written checklist, with supplies restocked and any damage photographed the same day.",
+        },
+        {
+          title: "Good-neighbour rules",
+          body: "With no City licence, complaints go through the noise and property by-laws. We set clear quiet hours, guest limits and parking instructions, and deal with problems early.",
+        },
+      ],
+    },
+    faqs: [
+      {
+        question: "Do I need a licence to run an Airbnb in Kitchener?",
+        answer:
+          "Not from the City today. Council decided in June 2025 not to license short-term rentals, and we found no newer decision when we checked in December 2026. Zoning, the Fire Code, condo rules, insurance and tax still apply, so confirm with the City before you list.",
+      },
+      {
+        question: "Can I rent out a Kitchener home I do not live in?",
+        answer:
+          "The City has no rule that a short-term rental must be your main home, which is the big difference from Waterloo next door. Your zoning, condo declaration, mortgage or lease, and insurance can still limit it, so check those first.",
+      },
+      {
+        question: "How much does Airbnb management cost in Kitchener?",
+        answer:
+          "It depends on the home and how much you hand over, so we do not publish one price. We visit the home, then give you the fee and exactly what it covers in writing. The estimate is free and there is no obligation.",
+      },
+      {
+        question: "Can you take over a Kitchener listing I already have?",
+        answer:
+          "Yes. The listing stays in your account, so it keeps its reviews and history. We join as co-host and agree any changes to the photos, pricing or house rules with you first.",
+      },
+      {
+        question: "Do you manage longer stays in Kitchener too?",
+        answer:
+          "Yes. Furnished stays of a month or more suit travelling medical staff, contractors and families between homes. They need a different agreement and insurance from nightly stays, so we look at which fits your home before listing it.",
+      },
     ],
     areasServed: [
       "Downtown Kitchener",
@@ -102,7 +155,7 @@ export const serviceAreas: ServiceArea[] = [
       {
         title: "No City licence, for now",
         body:
-          "On 23 June 2025 Kitchener City Council decided not to pursue a licensing programme for short-term rentals. When we last checked, in October 2026, there was no newer decision, so there is no City licence, principal-residence rule or night cap. Complaints are handled through existing by-laws such as the Noise By-law and the Property Standards By-law. Council could revisit this, so confirm the current position with the City before you list.",
+          "On 23 June 2025 Kitchener City Council decided not to pursue a licensing programme for short-term rentals. When we last checked, in December 2026, there was no newer decision, so there is no City licence, principal-residence rule or night cap. Complaints are handled through existing by-laws such as the Noise By-law and the Property Standards By-law. Council could revisit this, so confirm the current position with the City before you list.",
       },
       {
         title: "No licence does not mean no rules",
@@ -122,10 +175,10 @@ export const serviceAreas: ServiceArea[] = [
     ],
     highlightedServices: ["airbnb-co-hosting", "short-term-rental-management", "guest-communication", "property-care"],
     coordinates: { lat: 43.45, lng: -80.49 },
-    heading: "Airbnb co-hosting and management in Kitchener",
+    heading: "Airbnb management and co-hosting in Kitchener",
     seoTitle: "Airbnb Management in Kitchener, Ontario",
     seoDescription:
-      "Airbnb co-hosting and management in Kitchener, Ontario, from the team that runs a townhome here. Kitchener has no rental licence today; here is what applies.",
+      "Airbnb management in Kitchener, Ontario, by a team that hosts here: guests, pricing, cleaning and upkeep. We visit your home and quote in writing.",
   },
 
   {
@@ -136,11 +189,64 @@ export const serviceAreas: ServiceArea[] = [
     propertyQuery: { city: "Waterloo" },
     guides: ["ontario-short-term-rental-rules", "how-much-does-an-airbnb-co-host-charge-canada"],
     summary:
-      "Airbnb co-hosting in Waterloo, where a licence, an owner-occupancy rule and a 275-day cap apply, and where we run two homes.",
+      "Airbnb management and co-hosting in Waterloo, where a licence, an owner-occupancy rule and a 275-day cap apply, and where we run a three-bedroom house.",
     intro: [
       "Waterloo is where we run a pet-friendly three-bedroom house minutes from the University of Waterloo and Wilfrid Laurier. It is a family-sized home, which is what this city's guests most often ask for.",
       "Demand follows the universities and the tech sector rather than tourism. Co-op terms at the University of Waterloo start in January, May and September, Laurier adds its own calendar, and Uptown Waterloo and the research park bring contractors, researchers and relocating staff who stay for weeks. Move-in weekends and convocation bring visiting families.",
       "Waterloo also has one of the stricter regimes in the region. Before pricing or photos, the first question for an Airbnb co-host in Waterloo is whether your home can be licensed, and that depends on whether you live in it.",
+    ],
+    updatedAt: "2026-12-16",
+    management: {
+      heading: "Airbnb management in Waterloo, by a team that hosts here",
+      intro: [
+        "Viora Hosting looks after short-term rentals in Waterloo for homeowners: guest messages, pricing, cleaning, supplies and repairs, with a clear report every month. The listing stays in your own Airbnb account and Airbnb pays you directly.",
+        "It starts with a visit to your home. We walk through it with you, talk through whether the City can license it, and stage it so it is ready for guests. Our fee and the scope are in writing before anything begins.",
+      ],
+      points: [
+        {
+          title: "The licence question first",
+          body: "We go through the City's checklist with you before talking about photos or pricing: who lives there, the floor and parking plans, the inspections and the record check. The application is yours to make, and the listing waits until the licence is in place.",
+        },
+        {
+          title: "Pricing for the university calendar",
+          body: "Co-op terms turn over in January, May and September, and move-in and convocation weekends fill early. We set rates and minimum stays around those dates, and plan which nights to use within the 275-day cap.",
+        },
+        {
+          title: "Homes set up for families",
+          body: "Our Waterloo house has three queen bedrooms, two living areas and a fenced yard, and it takes pets. Visiting parents and relocating families look for exactly that, so we help you show what your home does well.",
+        },
+        {
+          title: "Cleaning and upkeep",
+          body: "Turnovers are booked against the live calendar and done to a written checklist. Small repairs go ahead within a limit you set, and anything bigger comes to you first.",
+        },
+      ],
+    },
+    faqs: [
+      {
+        question: "Do I need a licence to run an Airbnb in Waterloo?",
+        answer:
+          "Yes, for stays of 30 days or less. New licences cost $460 to $600 for houses, townhouses and secondary units (Class B) and $520 to $675 for apartments (Class S), depending on bedrooms. You must have the licence before you advertise.",
+      },
+      {
+        question: "Can I Airbnb a Waterloo house I do not live in?",
+        answer:
+          "Not for stays of 30 days or less. The City says you cannot operate a short-term rental if you do not live in the unit. Stays of more than 30 days are possible, but most homes then need the City's long-term rental licence instead.",
+      },
+      {
+        question: "How many nights a year can I rent out my Waterloo home?",
+        answer:
+          "Up to 275 days a year with a short-term rental licence, with no single stay longer than 30 days and no more than five bedrooms.",
+      },
+      {
+        question: "How much does Airbnb management cost in Waterloo?",
+        answer:
+          "It depends on the home and how much you hand over, so we do not publish one price. We visit the home, then give you the fee and exactly what it covers in writing. The estimate is free and there is no obligation.",
+      },
+      {
+        question: "When is Waterloo busiest for short-term rentals?",
+        answer:
+          "Around the start of university terms in January, May and September, at convocation, and during Oktoberfest in October. February and late December are usually quiet, which is when pricing and longer stays matter most.",
+      },
     ],
     areasServed: [
       "Uptown Waterloo",
@@ -176,10 +282,10 @@ export const serviceAreas: ServiceArea[] = [
     ],
     highlightedServices: ["airbnb-co-hosting", "short-term-rental-management", "revenue-management", "property-care"],
     coordinates: { lat: 43.46, lng: -80.52 },
-    heading: "Airbnb co-hosting in Waterloo, Ontario",
-    seoTitle: "Airbnb Co-Host in Waterloo, Ontario",
+    heading: "Airbnb management and co-hosting in Waterloo, Ontario",
+    seoTitle: "Airbnb Management in Waterloo, Ontario",
     seoDescription:
-      "Airbnb co-hosting in Waterloo, Ontario: how the city's licence works, the 275-day cap, and how Viora Hosting runs two homes here. Check current rules first.",
+      "Airbnb management in Waterloo, Ontario: guests, pricing, cleaning and upkeep by a team that hosts here, plus the City licence and 275-day cap explained.",
   },
 
   {
@@ -188,11 +294,64 @@ export const serviceAreas: ServiceArea[] = [
     province: "ON",
     active: true,
     summary:
-      "Co-hosting and short-term rental management in London, Ontario, under one of the province's more detailed licensing regimes - where we also manage a home.",
+      "Airbnb, vacation and short-term rental management in London, Ontario, under one of the province's more detailed licensing regimes, where we run a three-bedroom townhouse.",
     intro: [
       "London is where we manage a three-bedroom townhouse that sleeps six, with two living areas and a dedicated workspace. It is the kind of home this city's guests ask for, and running it is how we know what the market actually needs.",
       "Demand here is driven less by tourism than by institutions. Western University and Fanshawe College bring visiting families at move-in, convocation and homecoming, and the London Health Sciences Centre hospitals and St. Joseph's draw patients' families and travelling medical staff throughout the year. Its position on the Highway 401 and 402 corridor brings contractors and people relocating who need a furnished place for weeks rather than nights.",
       "London also licenses short-term rentals more tightly than many Ontario cities, and the rules changed again on 1 October 2026. For owners, the first question is whether a property can be licensed at all, and only then how to run it well.",
+    ],
+    updatedAt: "2026-12-16",
+    management: {
+      heading: "Airbnb and vacation rental management in London, by a team that hosts here",
+      intro: [
+        "Viora Hosting manages Airbnbs and other short-term rentals in London, Ontario, for homeowners who want the income without the day-to-day. The listing stays in your own Airbnb account and Airbnb pays you directly. We take on the guest messages, pricing, cleaning, supplies and repairs, and send you a clear report every month.",
+        "It starts with a visit to your home. We walk through it with you, stage it and get it ready for guests, and put our fee and the scope in writing before anything begins.",
+      ],
+      points: [
+        {
+          title: "Licence-ready from the start",
+          body: "We go through the City's list with you before the listing goes live: the floor plan, the emergency contact, the two inspections and the licence number that every ad must show. The application is yours to make.",
+        },
+        {
+          title: "Pricing for London's calendar",
+          body: "Western and Fanshawe move-in, homecoming and convocation fill the city, while hospital visits bring guests all year. We set rates and minimum stays around those dates, not one flat price.",
+        },
+        {
+          title: "Room for groups and families",
+          body: "Our London townhouse sleeps six, with two living areas, an office and a gas fireplace. We know what groups ask before they book here, and we write and photograph your listing to answer it.",
+        },
+        {
+          title: "Cleaning, supplies and repairs",
+          body: "Turnovers are booked against the live calendar and done to a written checklist. Small repairs go ahead within a limit you set, and anything bigger comes to you first.",
+        },
+      ],
+    },
+    faqs: [
+      {
+        question: "Do I need a licence to run an Airbnb in London, Ontario?",
+        answer:
+          "Yes, for stays of 28 days or less, and you need it before you advertise. The first year costs $552: $201 for the licence and a one-time $351 for the property standards and fire inspections. After that it is $201 a year. The licence number must appear in every listing.",
+      },
+      {
+        question: "Can I Airbnb a London house I do not live in?",
+        answer:
+          "Not for stays of 28 days or less. The City ties the licence to your resident address, the place you normally live. It may also allow one other legal unit on that same property, such as a basement apartment. Ask the City about your address before you spend money on it.",
+      },
+      {
+        question: "What tax do guests pay on a London short-term rental?",
+        answer:
+          "A 5% Municipal Accommodation Tax plus HST on the room cost, shown as a separate line on the guest's receipt. Check whether your booking platform collects it for you. If it does not, sending it in is your job as the licence holder.",
+      },
+      {
+        question: "How much does Airbnb management cost in London?",
+        answer:
+          "It depends on the home and how much you hand over, so we do not publish one price. We visit the home, then give you the fee and exactly what it covers in writing. The estimate is free and there is no obligation.",
+      },
+      {
+        question: "Can you take over a London listing I already have?",
+        answer:
+          "Yes. The listing stays in your account, so it keeps its reviews and history. We join as co-host and agree any changes to the photos, pricing or house rules with you first.",
+      },
     ],
     areasServed: [
       "Downtown London",
@@ -217,9 +376,9 @@ export const serviceAreas: ServiceArea[] = [
           "Since 31 March 2026 every short-term accommodation has had to pass a property standards inspection and a fire safety inspection. Unhosted rentals are limited to five bedrooms, and a local emergency contact must be able to attend within one hour. Condo owners need written authorization from the board and renters need it from their landlord before applying.",
       },
       {
-        title: "Accommodation tax: confirm the rate",
+        title: "Accommodation tax: 5% plus HST",
         body:
-          "London charges a Municipal Accommodation Tax on short stays, shown as a separate line on the guest's receipt, plus HST. When we checked in October 2026 the City's licensing page gave the rate as 4% while its tax page and by-law gave 5% from 1 May 2025, so confirm the current rate with the City. Do not assume the platform collects it for you here.",
+          "London charges a 5% Municipal Accommodation Tax on the room cost of short stays, plus HST, shown as a separate line on the guest's receipt. That was the rate on the City's licensing and tax pages when we checked in December 2026. Do not assume the platform collects it for you here.",
       },
       {
         title: "Mid-term stays suit this market",
@@ -232,7 +391,7 @@ export const serviceAreas: ServiceArea[] = [
     heading: "Airbnb management and co-hosting in London, Ontario",
     seoTitle: "Airbnb Management in London, Ontario",
     seoDescription:
-      "Airbnb co-hosting and short-term rental management in London, Ontario: licensing-aware operations, guest support, turnovers and a local home we manage.",
+      "Airbnb and vacation rental management in London, Ontario: guests, pricing, cleaning and upkeep by a team that hosts here. We visit and quote in writing.",
   },
 
   {

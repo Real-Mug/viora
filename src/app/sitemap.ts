@@ -67,6 +67,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   for (const area of [...activeProvinceHubs(), ...activeServiceAreas()]) {
     entries.push({
       url: absoluteUrl(`/locations/${area.slug}`),
+      ...(area.updatedAt ? { lastModified: new Date(area.updatedAt) } : {}),
       changeFrequency: "monthly",
       priority: 0.7,
     });
