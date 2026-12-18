@@ -350,7 +350,7 @@ export const posts: Post[] = [
     readingMinutes: 10,
     relatedServices: ["airbnb-co-hosting", "short-term-rental-management", "revenue-management"],
     relatedPosts: ["what-is-airbnb-co-hosting", "short-term-rental-management-checklist"],
-    seoTitle: "Airbnb Fees for Hosts in Canada (2026) and Co-Host Costs",
+    seoTitle: "Airbnb Fees for Hosts in Canada and Co-Host Costs",
     seoDescription:
       "Airbnb charges most hosts a 15.5% service fee. See what it applies to, a worked example of your payout, and how co-host fees in Canada are calculated on top.",
     body: [
