@@ -340,39 +340,98 @@ export const posts: Post[] = [
 
   {
     slug: "how-much-does-an-airbnb-co-host-charge-canada",
-    title: "How Much Does an Airbnb Co-Host Charge in Canada?",
+    title: "Airbnb Host Fees in Canada: What Airbnb Takes and What a Co-Host Costs",
     excerpt:
-      "Co-host fees in Canada come in a few common shapes, and the headline number means little until you know what it is calculated on. Here is how pricing works, how Airbnb's payout splits work, and what to watch for.",
+      "Airbnb takes 15.5% from most hosts. A co-host's fee comes on top, and what it is calculated on matters as much as the rate. Here is what you pay, with a worked example, plus the red flags to watch for.",
     category: "co-hosting",
     publishedAt: "2026-10-18",
+    updatedAt: "2026-12-18",
     author: "Viora Hosting",
-    readingMinutes: 8,
+    readingMinutes: 10,
     relatedServices: ["airbnb-co-hosting", "short-term-rental-management", "revenue-management"],
     relatedPosts: ["what-is-airbnb-co-hosting", "short-term-rental-management-checklist"],
-    seoTitle: "Airbnb Co-Host Fees in Canada: What You Pay",
+    seoTitle: "Airbnb Fees for Hosts in Canada (2026) and Co-Host Costs",
     seoDescription:
-      "How Airbnb co-host fees work in Canada: percentage, flat and à-la-carte pricing, what the percentage is based on, payout splits and the red flags to avoid.",
+      "Airbnb charges most hosts a 15.5% service fee. See what it applies to, a worked example of your payout, and how co-host fees in Canada are calculated on top.",
     body: [
       {
         type: "paragraph",
-        text: "Ask around and you will hear that a co-host charges a percentage, and that is usually true. It is also not very useful on its own. Two co-hosts can quote the same percentage and cost you very different amounts, because they calculate it on different numbers, include different work and add different extras. This guide explains how Airbnb co-host fees in Canada are usually structured, so you can compare quotes properly before you sign anything.",
+        text: "Two fees come out of an Airbnb booking before money reaches you: Airbnb's own service fee and, if you work with one, your co-host's fee. This guide covers both. It starts with what Airbnb charges hosts in 2026, walks through a real-looking booking line by line, and then explains how co-host fees in Canada are built, so you can compare quotes properly before you sign anything.",
+      },
+      {
+        type: "callout",
+        title: "The short answer",
+        text: "Airbnb charges most hosts a single service fee of 15.5%, taken from the nightly price plus any cleaning or pet fees you add. A co-host's fee comes on top of that. Co-hosts usually charge a percentage, a flat monthly fee or a price per task, and the same percentage can cost you very different amounts depending on what it is calculated on.",
+      },
+      { type: "heading", level: 2, text: "What Airbnb charges hosts in 2026" },
+      {
+        type: "paragraph",
+        text: "Airbnb's help centre says that in 2026, home hosts switched to a single service fee. Under it, the whole fee is deducted from your earnings and guests pay no separate Airbnb fee on top. The key facts:",
+      },
+      {
+        type: "list",
+        items: [
+          "Most hosts pay a single service fee of 15.5%. Airbnb says this applies to almost all home hosts (listings in Brazil and Mexico pay 16%).",
+          "The fee is charged on the booking subtotal: the nightly price plus any extra fees you set, such as a cleaning or pet fee. It does not apply to taxes.",
+          "The older split fee is mostly gone. Under it, most hosts paid about 3% and the guest paid a separate service fee of roughly 14.1% to 16.5%.",
+          "Bookings made before you moved to the single fee keep the split fee, even if the stay happens after the switch. If your earnings breakdown shows both, that is why.",
+          "Depending on where you are, sales tax may be charged on Airbnb's fee. Airbnb says the fee shown is tax-inclusive where that applies, so check your earnings breakdown and ask your accountant how to treat it.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The simplest way to see your own numbers is in the Airbnb app: open a reservation and look at the earnings breakdown. It shows the subtotal, Airbnb's fee and your payout for that booking.",
+      },
+      { type: "heading", level: 2, text: "A worked example: one booking, line by line" },
+      {
+        type: "paragraph",
+        text: "Take a three-night stay at $200 a night with a $120 cleaning fee. The figures are made up for illustration, but the arithmetic is how Airbnb's single fee works:",
+      },
+      {
+        type: "list",
+        items: [
+          "Booking subtotal: 3 nights × $200 + $120 cleaning = $720",
+          "Airbnb's single service fee: 15.5% of $720 = $111.60",
+          "Your payout from Airbnb: $720 − $111.60 = $608.40",
+          "Of that payout, the cleaning share is $101.40 (the $120 fee less its 15.5%), which normally goes to the cleaner",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Now add a co-host who charges 20%. That is a round number for the example, not a typical rate. Depending on what the 20% is calculated on, the same booking costs you:",
+      },
+      {
+        type: "list",
+        items: [
+          "20% of the full $720 booking: $144.00",
+          "20% of your $608.40 payout: $121.68",
+          "20% of your payout without the cleaning share ($507.00): $101.40",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "That is a $42.60 difference on a single booking, from the same headline rate. Over a year of bookings it adds up to thousands of dollars, which is why the rest of this guide focuses on what a percentage is calculated on.",
+      },
+      { type: "heading", level: 2, text: "How co-host fees are built" },
+      {
+        type: "paragraph",
+        text: "Ask around and you will hear that a co-host charges a percentage, and that is usually true. It is also not very useful on its own. Two co-hosts can quote the same percentage and cost you very different amounts, because they calculate it on different numbers, include different work and add different extras.",
       },
       {
         type: "paragraph",
         text: "We are not going to give you a 'typical' percentage. We looked for one from Airbnb or from a published industry survey and could not find a source we would stand behind. Most figures online come from software vendors and management companies with an interest in the answer, and they disagree with each other. What we can do is show you how the pricing is built, which is what actually decides your cost.",
       },
-      { type: "heading", level: 2, text: "The three common fee structures" },
-      { type: "heading", level: 3, text: "A percentage of booking revenue" },
+      { type: "heading", level: 3, text: "Structure 1: a percentage of booking revenue" },
       {
         type: "paragraph",
         text: "This is the most common model. The co-host takes an agreed share of what each booking earns. The appeal is that it ties their income to yours: when the property earns more, they earn more, and in a quiet month they feel it too. The catch is that 'a percentage of revenue' can mean several different things.",
       },
-      { type: "heading", level: 3, text: "A flat monthly fee" },
+      { type: "heading", level: 3, text: "Structure 2: a flat monthly fee" },
       {
         type: "paragraph",
         text: "Some co-hosts charge a fixed amount each month regardless of bookings. It is predictable, which suits owners who budget carefully or who rent mostly for longer stays. It also means the co-host is paid the same whether the calendar is full or empty, so it is worth asking what they are doing to fill it.",
       },
-      { type: "heading", level: 3, text: "À-la-carte pricing" },
+      { type: "heading", level: 3, text: "Structure 3: à-la-carte pricing" },
       {
         type: "paragraph",
         text: "Here you pay for specific tasks: a fee per turnover, per check-in, per listing setup, or an hourly rate for maintenance coordination. This fits owners who want help with one or two things, such as guest messaging or cleaning coordination, and want to keep the rest. Airbnb's own Co-Host Network reflects this: co-hosts list which services they offer, from listing setup and pricing through to guest messaging, onsite support and cleaning, and agree pricing with the host.",
@@ -396,7 +455,7 @@ export const posts: Post[] = [
       },
       {
         type: "paragraph",
-        text: "The difference is not small. Airbnb's help centre says it is moving home hosts to a single host-only service fee, where the whole fee comes out of the host's payout, and that most hosts on that structure pay 15.5%. A percentage taken before that fee is deducted is a percentage of money you never receive. Including the cleaning fee in the base matters too, because cleaning money is mostly passed straight through to the cleaner.",
+        text: "As the worked example above shows, the difference is not small. With Airbnb's single fee, 15.5% comes out of the host's earnings, so a percentage taken before that fee is deducted is a percentage of money you never receive. Including the cleaning fee in the base matters too, because cleaning money is mostly passed straight through to the cleaner.",
       },
       {
         type: "callout",
@@ -502,7 +561,8 @@ export const posts: Post[] = [
         items: [
           "https://www.airbnb.com/help/article/3389",
           "https://www.airbnb.com/help/article/1534",
-          "https://www.airbnb.com/help/article/1857",
+          "https://www.airbnb.ca/help/article/1857",
+          "https://www.airbnb.ca/resources/hosting-homes/a/how-much-does-airbnb-charge-hosts-288",
           "https://www.airbnb.com/e/local-partners",
         ],
       },
